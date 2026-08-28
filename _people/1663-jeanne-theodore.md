@@ -40,7 +40,7 @@ The Hogue family would not have survived for long in New France without Jeanne T
 
 She marries at age 13 and has her first child (Marie Anne Therese, for whom not much is known) 2 years later at age 15. Pierre, born 1648, is 28 at the time of marriage.
 
-After bearing seven children with Pierre, Jeanne has one son with another man — Jacques Amelot Sanpeur — in 1694. This creates a far distant half-sibling relationship with the Sanpeur family. As noted below, she and Pierre appear to reconcile (or Pierre never knew of this relationship) and Jeanne has two more girls with Pierre in 1703 and 1705.
+After bearing seven children with Pierre, Jeanne has one son with another man — Jacques Amelot Sanpeur — in 1694. This creates a half-sibling relationship with the Sanpeur family. As noted below, she and Pierre appear to reconcile (or Pierre never knew of this relationship) and Jeanne has two more girls with Pierre in 1703 and 1705.
 
 
 ## Notes
