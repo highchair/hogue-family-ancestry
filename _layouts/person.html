@@ -86,8 +86,8 @@ layout: default
       <dd>{% include snippets/person-age.html string=page %} years old</dd>
     {%- endif -%}
   {%- else -%}
-  <dt>{% if page.death.date %}Died{% endif %}{% if page.death.date and page.buried.date %} / {% endif %}{% if page.buried.date %}Buried{% endif %}</dt>
-  <dd data-death-date="{{ person_died }}" data-death-place="{{ person_died_location }}">{% if page.age-at-death %}{{ page.age-at-death }} — {% endif %}{{ page.death.date | date: "%e %B %Y" }}{% if page.death.location %}, {{ page.death.location }}{% endif %}{% if page.buried.date %} / {{ page.buried.date | date: "%e %B %Y" }}{% if page.buried.location %}, {{ page.buried.location }}{% endif %}{% endif %}</dd>
+  <dt>{% if page.death.date %}Died{% endif %}{% if page.death.date and page.buried.date %} / {% endif %}{% if page.buried.date %}Buried{% endif %}{% if page.age-at-death %} / Age{% endif %}</dt>
+  <dd data-death-date="{{ person_died }}" data-death-place="{{ person_died_location }}">{{ page.death.date | date: "%e %B %Y" }}{% if page.death.location %}, {{ page.death.location }}{% endif %}{% if page.buried.date %} / {{ page.buried.date | date: "%e %B %Y" }}{% if page.buried.location %}, {{ page.buried.location }}{% endif %}{% endif %}{% if page.age-at-death %} — Age {{ page.age-at-death }}{% endif %}</dd>
   {%- endif -%}
 {%- endif -%}
 </dl>
@@ -160,11 +160,11 @@ layout: default
       {%- if union[0] -%}
         {%- for child in union[0].children -%}
           {%- if forloop.first -%}
-            <h5>Children</h5><ul class="no-decoration">
+            <h5>Children</h5><ol>
           {%- endif -%}
           <li>{% include snippets/person-link.html string=child.child %}</li>
         {%- endfor -%}
-            </ul>
+            </ol>
       {%- endif -%}
     </dd>
   {%- endfor -%}
@@ -210,7 +210,19 @@ layout: default
 {{ page.content }}
 
 <hr />
+{%- if page.timeline.size > 0 -%}
+  <h2>Timeline</h2>
+  <dl class="person__metadata">
+  {%- for item in page.timeline -%}
+    <dt class="{{ item.event }}">{{ item.date | date: "%e %B %Y" }}</dt>
+    <dd>
+      <strong style="text-transform: capitalize">{{ item.event }}</strong>: {{ item.note }}
+    </dd>
+  {%- endfor -%}
+  </dl>
 
+  <hr />
+{%- endif -%}
 {%- if page.father and page.mother -%}
   <h2>Lineage</h2>
   <ol class="person__lineage" reversed>
@@ -236,13 +248,15 @@ layout: default
     {%- endif -%}
   {%- endfor -%}
   </ol>
-{% endif %}
+
+  <hr />
+{%- endif -%}
 
 {% if page.revised-date %}
   <p><i><b>Last revised/updated</b> {{ page.revised-date | date: "%e %B %Y" }}</i></p>
 {% endif %}
 
-<nav>
+<nav aria-label="Previous or Next Person">
   <p>
     {% if page.previous %}<a href="{{ page.previous.url }}">Previous: {{ page.previous.name }}</a><br />{% endif %}
     {% if page.next %}<a href="{{ page.next.url }}">Next: {{ page.next.name }}</a>{% endif %}
