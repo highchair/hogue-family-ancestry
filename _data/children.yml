@@ -61,7 +61,7 @@
   - child: 1717-m-genevieve-hogue
   - child: 1720-louis-hogue
   - child: '4.85 Madeleine (1720 – 1777, age 57y)'
-  - child: '4.9 Marie Elisabeth Hogue (1722 – 1765, age 43y)'
+  - child: 1722-m-elisabeth-hogue
   - child: '4.10 Pierre Hogue (Aug 1725, dies at 9 days old)'
   - child: 'Baby Boy Hogue (Sep 1727, dies at 1 day old)'
 
@@ -69,15 +69,15 @@
   union-date: 1702-05-15
   union-location: 'Montreal, Quebec, Canada'
   children:
-  - child: 'Marie Louise Chartrand (1703 – ?), Riviere-des-Prairies, Quebec, Canada; marries Simon Corbeil (Tranchemontagne) on 3 July 1730'
-  - child: 'Baby Chartrand (born & died 24 April 1705)'
-  - child: 'Marie Angelique Chartrand (1706 – ?), Riviere-des-Prairies, Quebec, Canada; marries Charles Corbeil (Tranchemontagne) on 15 October 1731'
-  - child: 'Marie Josephe Chartrand (1709 – ?), Riviere-des-Prairies, Quebec, Canada; marries Paul Lauzon on 10 April 1725'
-  - child: 'Armand Herman Chartrand (1711 – ?), Riviere-des-Prairies, Quebec, Canada; marries Marie Therese Corbeil (Tranchemontagne) on 29 July 1736'
+  - child: 'Marie Louise Chartrand (1703 – ?), Riviere-des-Prairies, Quebec, Canada; married 3 July 1730 to Simon Corbeil (Tranchemontagne)'
+  - child: 'Baby Chartrand (14 April – 24 April 1705)'
+  - child: 'Marie Angelique Chartrand (1706 – ?), Riviere-des-Prairies, Quebec, Canada; married 15 October 1731 to Charles Corbeil (Tranchemontagne) on '
+  - child: 'Marie Josephe Chartrand (1709 – ?), Riviere-des-Prairies, Quebec, Canada; married 10 April 1725 to Paul Lauzon'
+  - child: 'Armand Herman Chartrand (1711 – ?), Riviere-des-Prairies, Quebec, Canada; married 29 July 1736 to Marie Therese Corbeil (Tranchemontagne)'
   - child: 'Marie Anne Chartrand (1715 – ?), Riviere-des-Prairies, Quebec, Canada'
-  - child: 'Elisabeth Isabelle Chartrand (1718 – ?), Riviere-des-Prairies, Quebec, Canada; marries Jacques Lacombe (?–14 April 1741 in Sault au Recollet, Quebec, Canada) on 2 May 1740'
-  - child: 'Pierre Chartrand (1720 – ?) Riviere-des-Prairies, Quebec, Canada; marries Marie Josephe Quevillon on 3 July 1741'
-  - child: 'Francois Chartrand (1723 – 1723, 0y), Rivieres-des-Prairies, Quebec, Canada'
+  - child: 'Elisabeth Isabelle Chartrand (1718 – ?), Riviere-des-Prairies, Quebec, Canada; married 2 May 1740 to Jacques Lacombe (?–14 April 1741 in Sault au Recollet, Quebec, Canada)'
+  - child: 'Pierre Chartrand (1720 – ?) Riviere-des-Prairies, Quebec, Canada; married 3 July 1741 to Marie Josephe Quevillon'
+  - child: 'Francois Chartrand (1723 – 1723), Rivieres-des-Prairies, Quebec, Canada'
   - child: 'Jean Baptiste Chartrand (1727 – 1728, 1y), Rivieres-des-Prairies, Quebec, Canada'
   - child: 'Jean Chartrand; marries Marguerite Corbeil'
 
@@ -100,35 +100,35 @@
   - child: 'Jean Baptiste Hogue (1735 – ?) b T x X'
   - child: 'Marie Barbe Hogue (1738 – 1738, age 0) b d T x X'
   - child: 'Francois Marie Hogue (#3) (1738 – 1739, age 1) b d T X'
-  - child: 'M-Therese Catherine Hogue (1740 – 1777, age 37) bm T x X'
+  - child: 'Marie Therese Catherine Hogue (1740 – 1777, age 37) bm T x X'
   - child: 'Joseph Hogue (? – ?) T x'
 
 - partnership: '1703-m-josephe-hogue 1697-pierre-cadieux'
   union-date: 1722-10-26
   union-location: 'Riviere-des-Prairies, Quebec, Canada'
   children:
-  - child: 'Marie Anne Cadieux (27 July 1723 – ?); marries Jean Baptiste Quevillon in 1744'
-  - child: 'Francois Cadieux (20 May 1725 – ?); marries Marie Louise Quevillon in 1748'
-  - child: 'Marie Josephe Cadieux (8 July 1727 – 7 September 1730, age 3)'
-  - child: 'Marie Marguerite Cadieux (31 March 1729 – ?); marries Jean Baptiste Roy'
+  - child: 'Marie Anne Cadieux (27 July 1723 – ?); married 1744 to Jean Baptiste Quevillon'
+  - child: 'Francois Cadieux (20 May 1725 – ?); married 1748 to Marie Louise Quevillon'
+  - child: 'Marie Josephe Cadieux (8 July 1727 – 7 September 1730, 3y)'
+  - child: 'Marie Marguerite Cadieux (31 March 1729 – ?); married Jean Baptiste Roy'
   - child: 'Joseph Marie Cadieux (1 September 1730 – ?)'
-  - child: 'Marie-Josephe Amable Cadieux (1732 – ?); marries Joseph Maurice Lafantaisie in 1757'
-  - child: 'Joseph Cadieux (1734 – ?); marries Marie Angelique Lafantaisie in 1763'
-  - child: 'Armand Cadieux (? – ?); marries Marie Joly in 1762'
-  - child: 'Marie Catherine Cadieux (1736 – ?); marries Louis Blais on 12 January 1767'
-  - child: 'Pierre Cadieux (1740 – ?); marries Marie Louise Brazo in 1762'
+  - child: 'Marie-Josephe Amable Cadieux (1732 – ?); married 1757 to Joseph Maurice Lafantaisie'
+  - child: 'Joseph Cadieux (1734 – ?); married 1763 to Marie Angelique Lafantaisie'
+  - child: 'Armand Cadieux (? – ?); married 1762 to Marie Joly'
+  - child: 'Marie Catherine Cadieux (1736 – ?); married 12 January 1767 to Louis Blais'
+  - child: 'Pierre Cadieux (1740 – ?); married 1762 to Marie Louise Brazo'
 
 - partnership: '1705-m-marguerite-hogue 1704-jean-archambault'
   union-date: 1727-11-17
   union-location: 'Riviere-des-Prairies, Quebec, Canada'
   children:
     - child: 'Baby Archambault (? – 24 September 1728) in Riv.-des-Prairies, Quebec, Canada'
-    - child: 'Jean Archambault (about June 1729 – ?) in Contrecoeur, Quebec, Canada; marries Marie-Charlotte Bousquet 6 February 1754'
-    - child: 'Marie Josephe Archambault (2 April 1730 – ?) in Contrecoeur; marries Florentin Vigean 8 November 1751'
-    - child: 'Marie Genevieve Archambault (15 December 1734 – ?) in Chambly, Quebec, Canada; marries Joseph Lebrodeur 9 January 1758'
-    - child: 'Jean Baptiste Archambault (11 December 1736 – ?) in Contrecoeur; marries M-Francoise Bousquet 12 January 1761'
-    - child: 'Joseph Amable Archambault (bap. 6 January 1739 – ? in Contrecoeur; marries Mariedesanges Meunier Lapierre 18 October 1762'
-    - child: 'Pierre Archambault (4 April 1741 – ?) in St. Denis-sur Richelieu; marries Genevieve Tetro 23 January 1764'
+    - child: 'Jean Archambault (about June 1729 – ?) in Contrecoeur, Quebec, Canada; married 6 February 1754 to Marie-Charlotte Bousquet'
+    - child: 'Marie Josephe Archambault (2 April 1730 – ?) in Contrecoeur; married 8 November 1751 to Florentin Vigean'
+    - child: 'Marie Genevieve Archambault (15 December 1734 – ?) in Chambly, Quebec, Canada; married 9 January 1758 to Joseph Lebrodeur'
+    - child: 'Jean Baptiste Archambault (11 December 1736 – ?) in Contrecoeur; married 12 January 1761 to M-Francoise Bousquet'
+    - child: 'Joseph Amable Archambault (bap. 6 January 1739 – ?) in Contrecoeur; married 18 October 1762 to Mariedesanges Meunier Lapierre'
+    - child: 'Pierre Archambault (4 April 1741 – ?) in St. Denis-sur Richelieu; married 23 January 1764 to Genevieve Tetro '
     - child: 'Claude Archambault (28 February 1744 – 29 February 1744) in St. Denis-sur Richelieu'
     - child: 'Marie Madeleine Archambault (28 February 1744 – 1 March 1744) in St. Denis-sur Richelieu'
 
@@ -136,29 +136,29 @@
   union-date: 1734-02-15
   union-location: 'Riviere-des-Prairies, Quebec, Canada'
   children:
-    - child: 'Marie Anne Hogue (1735 - ?)'
-    - child: 'Marie Marguerite Hogue (1739 - 1780)'
-    - child: 'Jean Baptiste Amable Hogue (1737 - 1756)'
+    - child: 1735-m-anne-hogue
+    - child: 1739-m-marguerite-hogue
+    - child: 1737-j-b-amable-hogue
     - child: 1740-jean-marie-hogue
-    - child: 'Joseph Amable Hogue (1742 - ?)'
-    - child: 'Marie Amable Hogue (1744 - 1776)'
-    - child: 'Marie Josephe (1745 - ?)'
+    - child: 1742-joseph-amable-hogue
+    - child: 'Marie Amable Hogue (1744 - 1776, 32y)'
+    - child: 'Marie Josephe Hogue (1745 - ?)'
     - child: 'Marie Louise Amable Hogue (1748 - ?)'
     - child: 'Francois Hogue (1750 - ?)'
-    - child: 'Toussaint Hogue (1752 - 1776 )'
+    - child: 'Toussaint Hogue (1752 - 1776, 24y)'
     - child: 'Gabriel Hogue (1756 - ?)'
 
 - partnership: '1709-jean-b-hogue 1716-m-josephe-desranlot'
   union-date: 1758-02-01
   union-location: 'St. Charles-sur-Richelieu, Quebec, Canada'
   children:
-    - child: 'Joseph Hogue (1758 - 1773)'
+    - child: 'Joseph Hogue (1758 - 1773, 15y)'
 
 - partnership: '1713-francois-hogue m-marguerite-tetrault'
   union-date: 1734-11-03
   union-location: 'Vecheres, Quebec, Canada'
   children:
-    - child: 'Francois Amable Hogue (1735 – 1755)'
+    - child: 'Francois Amable Hogue (1735 – 1755, 20y)'
     - child: 'Marie Catherine Hogue (1736 – ?)'
     - child: 'Joseph Marie Hogue (1740 – ?)'
     - child: 'Jean Baptiste Hogue (1741 – ?)'
@@ -193,15 +193,65 @@
     - child: 'Barbe Amable Gaulin (28 March 1742 – ?); married 5 February 1759 to Jean Baptiste Valiquet'
     - child: 'M. Madeleine Amable Gaulin (11 October 1743 – ?)'
     - child: 'Marie Gaulin (? – ?); married 5 February 1759 to Jean Baptiste Valiquet; married 31 March 1761 to Julien Leblan'
-    - child: 'M. Therese Amable Gaulin (6 August 1746 – 17 August 1746, 11 days)'
+    - child: 'M. Therese Amable Gaulin (6 August 1746 – 17 August 1746, 11d)'
     - child: 'Augustin Amable Gaulin (8 November 1747 (bap.) – 29 April 1748, 5m 21d)'
+
+- partnership: '1722-m-elisabeth-hogue Claude Vandandaique'
+  union-date: 1740-11-07
+  union-location: 'Riviere-des-Prairies, Quebec, Canada'
+  children:
+    - child: 'Claud Amable Vandandaique (7 November – 19 November 1741, 12d); born and died in St. Denis-sur-Richelieu'
+    - child: 'Marie Elisabeth Amable Vandandaique (5 April 1743 – ?); married 24 November 1771 to Louis Durocher in St. Antoine-sur-Richelieu'
+    - child: 'Jean Baptiste Vandandaique (11 May 1744 – ?)'
+    - child: 'Marie Barbe Vandandaique (25 June 1746 – ?); married 2 October 1769 to Jean Thierry Langlois in St. Antoine-sur-Richelieu'
+    - child: 'Joseph Amable Vandandaique (9 June – 15 July 1748, 6d); born and died in St. Denis-sur-Richelieu'
+    - child: 'Joseph Amable Vandandaique (10 July 1749 – ?)'
+    - child: 'Marie Elisabeth Vandandaique (8 March – 9 March 1752, 1d); born and died in St. Denis-sur-Richelieu'
+    - child: 'Claude Amable Vandandaique (2 April 1756 – ?); born St Antoine-sur-Richelieu; married 30 January 1786 to Maire Rose Giboulou in St. Vincent-de-Paul'
+
+- partnership: '1722-m-elisabeth-hogue Pierre Blanchard'
+  union-date: 1764-01-09
+  union-location: 'St. Antoine-de-Chambly, Vercheres, Quebec, Canada [or] St. Antoine-sur-Richelieu, Quebec, Canada'
+  children:
+    - child: 'Marie Isabelle Blanchard (14 January 1765 – 10 June 1765)'
+
+- partnership: '1735-m-anne-hogue Toussaint Loiselle'
+  union-date: 1752-02-24
+  union-location: 'St. Charles-sur-Richelieu, Quebec, Canada'
+  children:
+    - child: 'Toussaint Loiselle (2 November 1752 – ?); born in St. Charles-sur-Richelieu; married 16 September 1774 to Joseph Tetro'
+    - child: 'Marie Anne Loiselle (19 March 1754 – ?); born in St. Charles-sur-Richelieu; married 27 September 1773 to Joseph Lachapelle'
+    - child: 'Jean Baptiste Loiselle (12 August 1755 – ?); born in St. Charles-sur-Richelieu; married 29 September 1783 to Marie Louise Tetro'
+    - child: 'Prudent Loiselle (24 April 1757 – ?); born in St. Charles-sur-Richelieu; married 9 July 1776 to Marie Louise Tetro'
+    - child: 'Pierre Loiselle (24 February 1759 – ?); born in St. Charles-sur-Richelieu; married 26 January 1778 to Marie Genevieve Deslandes'
+    - child: 'Joseph Loiselle (27 February 1761 – ?); born in St. Charles-sur-Richelieu; married 8 July 1782 to Judith Gosselin'
+
+- partnership: '1739-m-margeurite-hogue Prudent Beaudry'
+  union-date: 1755-01-20
+  union-location: 'St. Charles-sur-Richelieu, Quebec, Canada'
+  children:
+    - child: 'Marguerite Monique Beaudry (2/3 May – 21 May 1756, 18d); born in St. Charles-sur-Richelieu'
+    - child: 'Prudent Jean Baptiste Beaudry (23 June – August 1758, 2m)'
+    - child: 'Marie Madeleine Beaudry (16 July 1759 – ?); born in St. Charles-sur-Richelieu; married 30 September 1782 to Louis Dion Dutilly in Beloeil, Quebec'
+    - child: 'Louis Amable Beaudry (12 May 1761 – ?); born in St. Charles-sur-Richelieu; married 18 April 1785 to Marie Vadnay'
+    - child: 'Prudent Beaudry (17 February 1763 – 21 November 1765, 1y 10m); born in St. Charles-sur-Richelieu'
+    - child: 'Toussaint Beaudry (11 July 1765 – ?); born in St. Charles-sur-Richelieu; married 6 November 1786 to Marguerite Lambert in Beloeil, Quebec'
+    - child: 'Marguerite Beaudry (? – ?); married 18 October 1784 to Dominique Tetro'
+    - child: 'Marie Charlotte Beaudry (10 December 1768 – 30 March 1784, 15y 3m); born in St. Charles-sur-Richelieu'
+    - child: 'Pierre Beaudry (26 June 1770 – ?); born in St. Charles-sur-Richelieu'
+    - child: 'Marie des Anges (Mary of the Angels) Beaudry (21 October 1772 – ?); born in St. Charles-sur-Richelieu; married Augustin Hebert in Beloeil, Quebec'
+    - child: 'Marie Louise Beaudry (10 December 1773 – ?); born in Beloeil, Quebec; married 28 September 1795 to Gabriel Hebert in Beloeil, Quebec'
+    - child: 'Marie Genevieve Beaudry (8 February 1775 – ?); born in St. Charles-sur-Richelieu'
+    - child: 'Marie Genevieve Beaudry (21 June 1776 – ?); born in St. Charles-sur-Richelieu'
+    - child: 'Prudent Beaudry (16 August 1777 – ?); born in St. Charles-sur-Richelieu'
+    - child: 'Angelique Beaudry (26 September 1778 – ?); married 8 August 1791 tp Jacques Arrivee in Beloeil, Quebec'
 
 - partnership: '1740-jean-marie-hogue Marie Amable Brodeur'
   union-date: 1763-11-21
   union-location: 'St. Charles-sur-Richelieu, Quebec, Canada'
   children:
     - child: 1767-jean-marie-hogue
-    - child: 'Marie Josephe Hogue (14 February 1770 – 4 July 1770)'
+    - child: 'Marie Josephe Hogue (14 February – 4 July 1770)'
     - child: 'Francois Xavier Hogue (1772 – ?)'
     - child: 'Marie Amable Hogue (1775 – ?)'
     - child: 'Jean Baptiste Hogue (1778 – ?)'
@@ -213,45 +263,45 @@
     - child: 'Jean Marie Hogue (? – ?); married M. Louise Thouin in 1812'
     - child: 'Andre Hogue (1796 – ?)'
     - child: 'Pierre Hogue (1798 – ?)'
-    - child: 'Francois Xavier Hogue (b/bap: 17 June 1800 d/bur: 3/4 Sep 1800, St. Hyacinth)'
-    - child: 'Joseph Hogue (b/bap: circa 1819 d/bur: March 1821, St. Pierre, Sorel)'
-    - child: 'Catherine Hogue (married Charles Gagnon in 1820)'
-    - child: 'Antoine Hogue (married Elizabeth Smith in 1827)'
-    - child: 'Marguerite Hogue (married Ambroise Dumas in 1828)'
+    - child: 'Francois Xavier Hogue (17 June 1800 – 3/4 September 1800, 2m); born in St. Hyacinth)'
+    - child: 'Joseph Hogue (1819 – March 1821, 2y); born in St. Pierre, Sorel'
+    - child: 'Catherine Hogue; married 1820 to Charles Gagnon'
+    - child: 'Antoine Hogue; married 1827 to Elizabeth Smith'
+    - child: 'Marguerite Hogue; married 1828 to Ambroise Dumas'
     - child: 1815-michel-hogue
-    - child: 'Jean Baptiste Hogue (married Julie Langlais in 1836)'
+    - child: 'Jean Baptiste Hogue; married 1836 to Julie Langlais'
 
 - partnership: '1815-michel-hogue Marguerite Latour Ballard'
   union-date: 1835-11-09
   union-location: 'St. Pierre de Sorel, Quebec, Canada'
   children:
-    - child: 'Edouard Hogue (married Marie Trudel in 1860)'
-    - child: 'Jean Baptiste Hogue (married Julie Simmaura in 1863)'
-    - child: 'Michel Hogue (married M. Louise Boucher in 1863)'
+    - child: 'Edouard Hogue; married 1860 to Marie Trudel'
+    - child: 'Jean Baptiste Hogue; married 1863 to Julie Simmaura'
+    - child: 'Michel Hogue; married 1863 to M. Louise Boucher'
     - child: 1846-francois-hogue
 
 - partnership: '1846-francois-hogue Marie Helenburgh'
   union-date: 1859-05-09
   union-location: 'St. Pierre de Sorel, Quebec, Canada'
   children:
-    - child: 'Marie Louise Hogue (marries George Alfred Wiseman in Sep 1884)'
-    - child: 'Jean Marie Donat Hogue (marries Lea Rechetin in Oct 1898)'
+    - child: 'Marie Louise Hogue; married September 1884 to George Alfred Wiseman'
+    - child: 'Jean Marie Donat Hogue; married Oct 1898 to Lea Rechetin'
 
 - partnership: '1846-francois-hogue Marie Lemere'
   union-date: 1863-04-25
   union-location: '(Precious Blood Church ?), Woonsocket, Rhode Island'
   children:
-    - child: 'Adelard Hogue (1868 - 1957)'
-    - child: 'Christiana Hogue (1870 – 1962)'
-    - child: 'Bernadette Hogue (1876 – 1976)'
-    - child: 'Marie Alma Hogue (1878 – 1937)'
+    - child: 'Adelard Hogue (1868 - 1957, 89y)'
+    - child: 'Christiana Hogue (1870 – 1962, 92y)'
+    - child: 'Bernadette Hogue (1876 – 1976, 100y)'
+    - child: 'Marie Alma Hogue (1878 – 1937, 65y)'
     - child: 1880-albert-j-n-hogue
     - child: 'Theophite Hogue (1882 – ?)'
-    - child: 'Blanche Hogue (1885 – 1962)'
+    - child: 'Blanche Hogue (1885 – 1962, )'
     - child: 'Joseph Gabriel Hogue (see Notes)'
     - child: 'Joseph Narcisse Hogue (see Notes)'
     - child: 'Maria Hogue (? – ?)'
-    - child: 'Joseph Arcand Hogue (1893 – 1962)'
+    - child: 'Joseph Arcand Hogue (1893 – 1962, 69y)'
 
 - partnership: '1880-albert-j-n-hogue Juvenile Champagne'
   union-date: 1900-11-27
