@@ -19,7 +19,7 @@ baptized:
   date: 1703-06-20
   location: 'Riviere-des-Prairies, Quebec, Canada'
 death:
-  date:
+  date: '?'
   location:
 buried:
   date:

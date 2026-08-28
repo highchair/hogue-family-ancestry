@@ -13,7 +13,7 @@ revised-date: # Last time this information was updated
 # though, of course, there is no guarantee baptism quickly followed birth. Use 'about XXXX'
 
 born:
-  date:
+  date: # If no born date but a baptizes date, add 'about YYYY' here
   location:
 baptized:
   date:
@@ -23,7 +23,7 @@ baptized:
 # though, of course, there is no guarantee burial quickly followed death. Use 'about XXXX'
 
 death:
-  date:
+  date: '?' # If not date or death or burial, at least add a question mark. If no death date but a burial date, add 'about YYYY' here
   location:
 buried:
   date:
@@ -46,6 +46,7 @@ partners:
     spouse-born:
     spouse-born-location:
     spouse-death:
+    spouse-buried: 
 
 ---
 

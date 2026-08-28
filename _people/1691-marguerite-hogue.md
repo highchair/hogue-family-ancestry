@@ -19,7 +19,7 @@ baptized:
   date: 1691-12-09
   location: 'Montreal, Quebec, Canada'
 death:
-  date: 'Unknown'
+  date: 'about 1786'
   location:
 buried:
   date: 1786-01-20

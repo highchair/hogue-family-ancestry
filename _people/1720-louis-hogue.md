@@ -17,7 +17,7 @@ baptized:
   location: 'Riviere-des-Prairies, Quebec, Canada'
 
 death:
-  date:
+  date: 'about 1728'
   location:
 buried:
   date: 1728-07-08

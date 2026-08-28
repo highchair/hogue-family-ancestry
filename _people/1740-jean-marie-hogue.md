@@ -17,7 +17,7 @@ baptized:
   location: 'Vercheres, Quebec, Canada'
 
 death:
-  date:
+  date: '?'
   location:
 buried:
   date:
@@ -28,8 +28,8 @@ father: 1709-jean-b-hogue
 mother: 'Marie Marguerite Brasseau'
 
 partners:
-  - spouse: '1740-jean-marie-hogue Marie Amable Brodeur'
-    union: 'Marie Amable Brodeur (dit Devigne or Lavigne)'
+  - spouse: 'Marie Amable Brodeur (dit Devigne or Lavigne)'
+    union: '1740-jean-marie-hogue Marie Amable Brodeur'
     spouse-parents: 'daughter of Louis Brodeur and Elisabeth Archambault'
     spouse-born: 1748-03-15
     spouse-born-location: 'St. Charles-sur-Richelieu, Quebec, Canada (baptized)'

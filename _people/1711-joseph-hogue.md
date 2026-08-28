@@ -9,17 +9,12 @@ major_generation: 4
 generation: 4.4
 revised-date: 2013-12-23
 
-# If only the baptism date exists, we use that for an approximate birth date
-# though, of course, there is no guarantee baptism quickly followed birth. Use 'about XXXX'
 born: 
   date: 1711-02-23
   location:
 baptized:
   date: 1711-02-23
   location: 'Rivieres-des-Prairies, Quebec, Canada'
-
-# If only the buried date exists, we use that for an approximate death date
-# though, of course, there is no guarantee burial quickly followed death. Use 'about XXXX'
 death:
   date: 1733-12-13
   location: 'Riviere-des-Prairies, Quebec, Canada'
@@ -28,12 +23,8 @@ buried:
   location: 'Vercheres, Quebec, Canada'
 age-at-death: '22y 9m'
 
-# If parent names are strings, not unique slugs, they MUST match in order for children to be queried
 father: 1680-jean-b-hogue
 mother: 'Barbe Coiteux (Coetteux)'
-
-# If the spouse has no page of their own, use the FrontMatter below to store their metadata
-# Otherwise, use the unique IDs for spouse and union only
 
 #partners:
 #  - spouse:

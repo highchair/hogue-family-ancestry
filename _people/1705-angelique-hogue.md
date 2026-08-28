@@ -16,7 +16,7 @@ born:
   date: 'about 1705'
   location:
 baptized:
-  date: 1705
+  date: 'about 1705'
   location:
 death:
   date: 'about 1755'
