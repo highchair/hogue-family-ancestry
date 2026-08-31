@@ -241,9 +241,9 @@ layout: default
     {%- endif -%}
 
     {%- if father[0].name -%}
-      <li>{{ child.name }}, child of <a href="/person/{{ father[0].slug }}">{{ father[0].name }}</a> {% if father[0].born.date %}({{ father[0].born.date | date: "%Y" }}{% if father[0].death.date %}–{{ father[0].death.date | date: "%Y" }}{% endif %}{% endif %}) {% if mother[0].name %} and <a href="/person/{{ mother[0].slug }}">{{ mother[0].name }}</a> {% if mother[0].born.date %}({{ mother[0].born.date | date: "%Y" }}{% if mother[0].death.date %}–{{ mother[0].death.date | date: "%Y" }}{% endif %}{% endif %}){% else %} and {{ child.mother }}{% endif %}</li>
+      <li>{% if child.slug == page.slug %}{{ child.generation }} {{ child.name }}{% else %}{% include snippets/person-link.html string=child.slug %}{% endif %}, child of {{ father[0].name }}{% if mother[0].name %} and {{ mother[0].name }}{% else %} and {{ child.mother }}{% endif %}</li>
     {%- else -%}
-      <li>{{ child.name }} {% if child.born.date %}({{ child.born.date | date: "%Y" }}{% if child.death.date %}–{{ child.death.date | date: "%Y" }}{% endif %}{% endif %})</li>
+      <li>{% include snippets/person-link.html string=child.slug %}</li>
       {% break %}
     {%- endif -%}
   {%- endfor -%}
