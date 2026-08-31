@@ -39,7 +39,7 @@ partners:
 
 ## About
 
-Jean Marie is married at age 23 to a 15-year-old Marie Amable. They have their first child four years later when she is 19. They each have a child named after them, and the youngest is named for Jean Marie’s father. Their second child, Marie Josephe, only lives for just shy of five months. It is unknown if the others survived for long, but we know that the first son, Jean Marie, goes on to continue the Hogue line.
+Jean Marie is the second son and fourth child of Jean Baptiste and M. Marguerite. He is married at age 23 to a 15-year-old Marie Amable. They have their first child four years later when she is 19. They each have a child named after them, and the youngest is named for Jean Marie’s father. Their second child, Marie Josephe, only lives just shy of five months. It is unknown if the others survived for long, but we know that the first son, Jean Marie, goes on to continue the Hogue line.
 
 
 ## Notes

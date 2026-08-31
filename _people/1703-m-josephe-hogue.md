@@ -59,8 +59,8 @@ Marie Josephe is the second-to-last daughter of Pierre and Jeanne Theodore, born
 | Marie Marguerite Cadieux (birth)    | 12803  |
 | Marie Marguerite Cadieux (marriage) | 272186 |
 | Joseph Marie Cadieux (birth)        | 112950 |
-| M-Josephe Amable Cadieux (birth)    | 112995 |
-| M-Josephe Amable Cadieux (marriage) | 272156 |
+| M. Josephe Amable Cadieux (birth)    | 112995 |
+| M. Josephe Amable Cadieux (marriage) | 272156 |
 | Joseph Cadieux (birth)              | 113091 |
 | Joseph Cadieux (marriage)           | 272215 |
 | Armand Cadieux (marriage)           | 272211 |

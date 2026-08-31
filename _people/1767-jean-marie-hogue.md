@@ -5,8 +5,8 @@ name: 'Jean Marie Hogue'
 full-name:
 alt-names: []
 alt-spelling: []
-major_generation: 6.1
-generation: 6
+major_generation: 6
+generation: 6.1
 revised-date: 2013-12-23
 
 born:

@@ -1,8 +1,8 @@
 ---
 layout: person
 slug: 1735-m-anne-hogue
-name: 'Marie Anne Hogue'
-full-name:
+name: 'M. Anne Hogue'
+full-name: 'Marie Anne Hogue'
 alt-names: []
 alt-spelling: []
 major_generation: 5
@@ -52,14 +52,14 @@ The first born child of Jean Baptiste and Marie Marguerite is Marie Anne. She st
 
 <span lang="fr">Toussaint</span> dies in 1772, 20 years after their marriage at age 47, though this is suspect (see Notes). Marie Anne, at age 49, then marries <span lang="fr">Amable Liverois</span>, himself age 36, twelve years after the death of <span lang="fr">Toussaint</span>. They have no children that we know of.
 
-Interestingly, when <span lang="fr">Toussaint</span> and Marie Anne marry in 1752, Marie Anne’s parents name their new son <span lang="fr">Toussaint</span> (also born in 1752). <span lang="fr">Toussaint</span> is not a common “Hogue” name. Marie Anne’s brother <span lang="fr">Toussaint</span> will die at age 24 in 1776 — could he have ben involved in supporting the French during the American Revolution?
+Interestingly, when <span lang="fr">Toussaint</span> and Marie Anne marry in 1752, Marie Anne’s parents name [their new son <span lang="fr">Toussaint</span>]({% link _people/1752-toussaint-hogue.md %}) (also born in 1752). <span lang="fr">Toussaint</span> is not a common “Hogue” name. Marie Anne’s brother <span lang="fr">Toussaint</span> will die at age 24 in 1776 — could he have been involved in supporting the French during the American Revolution?
 
 
 ## Notes
 
 + **Death or burial** – Gen. 11.32 Marcel could not find burial information in the “PRDH” database for Marie Anne. Nor could he find definitive burial information in the “PRDH” database for Toussaint. The burial information shown is suspect because the “PRDH” file did not contain sufficient data to attribute the information to _this_ Toussaint. If the information is correct, then Marie-Anne remarries 12 years after the date shown, which would be unusual but not unlikely.
 + **Partner 1 marriage date** – The “AFGS” book “ROU 003”, entry #23, page 8, shows date of marriage as 24 January 1752, taking place in “Point-aux-Trembles”.  All other sources show the date and location shown here.
-+ **Amable Benoit** — Benoit has three children from a previous marriage (to Catherine Beique in 1759) when he marries Marie Anne. Catherine is shown as deceased, as well as Toussaint, on the “PRDH” marriage document for M-Anne and Benoit. M-Anne is 49 when she marries Benoit and he would be about 46 years of age. It is unknown if they have children – a “PRDH” search resulted in “No Record Found”.
++ **Amable Benoit** — Benoit has three children from a previous marriage (to Catherine Beique in 1759) when he marries Marie Anne. Catherine is shown as deceased, as well as Toussaint, on the “PRDH” marriage document for M. Anne and Benoit. M. Anne is 49 when she marries Benoit and he would be about 46 years of age. It is unknown if they have children – a “PRDH” search resulted in “No Record Found”.
 + Typically, the location of Canada is shown for familiarity purposes. At this time in Canadian history, it would have been known as “Nouvelle France” (New France). See (Generation 11.32) Marcel’s “Introduction” and “Story of Pierre” for additional information. _New France became the British Province of Quebec in 1763 after France ceded it in the Treaty of Paris at the end of the Seven Years’ War._
 
 <details markdown="1" class="rhythm">

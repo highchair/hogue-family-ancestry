@@ -1,8 +1,8 @@
 ---
 layout: person
 slug: 1739-m-marguerite-hogue
-name: 'Marie Marguerite Hogue'
-full-name:
+name: 'M. Marguerite Hogue'
+full-name: 'Marie Marguerite Hogue'
 alt-names: []
 alt-spelling: []
 major_generation: 5
@@ -30,7 +30,7 @@ mother: 'Marie Marguerite Brasseau'
 partners:
   - spouse: 'Prudent Beaudry'
     union: '1739-m-margeurite-hogue Prudent Beaudry'
-    spouse-parents: 'Son of Jean Baptiste Beaudry and Marie Madeleine Bougret'
+    spouse-parents: 'son of Jean Baptiste Beaudry and Marie Madeleine Bougret'
     spouse-born: 1724-04-29
     spouse-born-location: 'Pointe-aux-Trembles, Quebec, Canada (bap.)'
     spouse-death: '3 August 1778 (bur.)'
@@ -39,9 +39,9 @@ partners:
 
 ## About
 
-Marie Marguerite is 16 years old when she marries Prudent, who was 31 and whose first wife died only a year earlier. Marie Marguerite has her first child when she is 19. She will birth a total of 15 over the course of 22 years. Her first two children do not survive more than a few months and she will have at least another three children perish young. She dies at the age of 41 (_presumably from exhaustion_).
+Marie Marguerite is the second daughter of Jean Baptiste Hogue and M. Marguerite. She is 16 years old when she marries Prudent, who was 31 and whose first wife died only a year earlier. M. Marguerite has her first child when she is 19. She will birth a total of 15 over the course of 22 years. Her first two children do not survive more than a few months and she will have at least another three children perish young. She dies at the age of 41 (_presumably from exhaustion_).
 
-[5.1 Marie Anne]({% link _people/1735-m-anne-hogue.md %})’s mother-in-law is Marie Anne Beaudry. Is Jean Baptiste Beaudry, M. Marguerite’s husband’s father, her brother? We can assume that it was common to meet your future spouse at the wedding of one of your siblings (if they didn’t already know each other). Marie Anne was married three years before 1755, so it is possible that the wedding provided a venue for Marie Marguerite to meet Prudent.
+[5.1 Marie Anne]({% link _people/1735-m-anne-hogue.md %})’s mother-in-law is Marie Anne Beaudry. Is Jean Baptiste Beaudry, M. Marguerite’s husband’s father, her brother? We can assume that it was common to meet your future spouse at the wedding of one of your siblings (if they didn’t already know each other). Marie Anne was married three years before 1755, so it is possible that the wedding provided a venue for Marie Marguerite to meet Prudent. Further, M. Marguerite’s younger sister [3.6] [M. Amable]({% link _people/1744-m-amable-hogue.md %}) will marry Antoine Beaudry, Prudent’s brother, 12 years later.
 
 Though, as noted below, Prudent was still married to his first wife in 1752.
 
@@ -49,7 +49,7 @@ Though, as noted below, Prudent was still married to his first wife in 1752.
 ## Notes
 
 + **Birth or baptism** – No date of birth or location were shown on the “PRDH” baptismal document. This is also the case for her burial document.
-+ **Prudent Beaudry** — Prudent is previously married to M-Louise Bissonet — she dies in 1754 at the age of 28. It is unknown if there are children from this marriage. The “AFGS” book “ROU 003”, entry 34, page 9, shows the date of the marriage to M. Marguerite as “28 January 1755”, and the “GPFR” source shows the date as “20 January 1754”. The reason for the conflict in these dates is unknown, but the most common date from all source materials for this couple is shown above.
++ **Prudent Beaudry** — Prudent is previously married to M. Louise Bissonet — she dies in 1754 at the age of 28. It is unknown if there are children from this marriage. The “AFGS” book “ROU 003”, entry 34, page 9, shows the date of the marriage to M. Marguerite as “28 January 1755”, and the “GPFR” source shows the date as “20 January 1754”. The reason for the conflict in these dates is unknown, but the most common date from all source materials for this couple is shown above.
 + Typically, the location of Canada is shown for familiarity purposes. At this time in Canadian history, it would have been known as “Nouvelle France” (New France). See (Generation 11.32) Marcel’s “Introduction” and “Story of Pierre” for additional information. _New France became the British Province of Quebec in 1763 after France ceded it in the Treaty of Paris at the end of the Seven Years’ War._
 
 <details markdown="1" class="rhythm">

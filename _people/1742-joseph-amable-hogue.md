@@ -17,7 +17,7 @@ baptized:
   location: 'St. Charles-sur-Richelieu, Quebec, Canada'
 
 death:
-  date:
+  date: '?'
   location:
 buried:
   date:
@@ -42,9 +42,9 @@ partners:
 
 ## About
 
-The second son of 4.3 Jean Baptiste and Marie Marguerite Brasseau lives at least to the age of 45, when he marries M-Angelique. It is unknown if Joseph is previously married, or if he had children, either from a previous marriage or from his marriage to M-Angelique.
+Joseph Amable is the third son and fifth child of Jean Baptiste and M. Marguerite. He lives at least to the age of 45, when he marries M. Angelique. It is unknown if Joseph is previously married, or if he had children, either from a previous marriage or from his marriage to M. Angelique.
 
 
 ## Notes
 
-+ **M-Angelique previous marriage** – “AFGS” “PRDH” database shows M-Angelique as the widow of “Pierre Auge” and that her son “J-Baptiste Auge” from this previous marriage attended the wedding to Joseph Amable. The surname “Auge” is sometimes shown as “Auger.” M-Angelique’s surname is sometimes shown “Derousselle Sansoucie” (same as her father), and her mother’s surname is sometimes shown as “Filliatreault” in source materials. Joseph’s residence is shown as “St. Charles” on the marriage document; hers is shown as “St. Michel”.
++ **M. Angelique previous marriage** – “AFGS” “PRDH” database shows M-Angelique as the widow of “Pierre Auge” and that her son “J. Baptiste Auge” from this previous marriage attended the wedding to Joseph Amable. The surname “Auge” is sometimes shown as “Auger.” M. Angelique’s surname is sometimes shown “Derousselle Sansoucie” (same as her father), and her mother’s surname is sometimes shown as “Filliatreault” in source materials. Joseph’s residence is shown as “St. Charles” on the marriage document; hers is shown as “St. Michel.”
