@@ -5,8 +5,10 @@ name: 'M. Josephe Hogue'
 full-name: 'Marie Josephe Hogue'
 alt-names: []
 alt-spelling: [ 'Marie Josephte Hogue' ]
-major_generation: 3
-generation: 3.11
+generation:
+  major: 3
+  display: '3.11'
+  sort: 3011
 revised-date: 2013-06-27
 
 father: 1648-pierre-hogue

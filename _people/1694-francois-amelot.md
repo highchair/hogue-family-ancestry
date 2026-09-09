@@ -5,8 +5,10 @@ name: 'Francois Amelot (Sanpeur)'
 full-name:
 alt-names: []
 alt-spelling: []
-major_generation: 3
-generation: '3.10'
+generation:
+  major: 3
+  display: '3.10'
+  sort: 3010
 revised-date: 2013-06-27
 
 father: 'Jacques Amelot Sanpeur'

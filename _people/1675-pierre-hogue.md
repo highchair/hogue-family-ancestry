@@ -5,8 +5,10 @@ name: 'Pierre Hogue'
 full-name:
 alt-names: []
 alt-spelling: []
-major_generation: 3
-generation: 3.2
+generation:
+  major: 3
+  display: 3.2
+  sort: 3002
 revised-date: 2013-03-27
 
 father: 1648-pierre-hogue

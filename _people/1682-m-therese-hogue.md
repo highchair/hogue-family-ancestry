@@ -5,8 +5,10 @@ name: 'M. Therese Hogue'
 full-name: 'Marie Therese Hogue'
 alt-names: [ 'Marie Anne Hogue' ]
 alt-spelling: []
-major_generation: 3
-generation: 3.5
+generation:
+  major: 3
+  display: 3.5
+  sort: 3005
 revised-date: 2013-06-27
 
 father: 1648-pierre-hogue

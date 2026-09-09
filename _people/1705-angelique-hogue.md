@@ -5,8 +5,10 @@ name: 'Angelique Hogue'
 full-name:
 alt-names: []
 alt-spelling: []
-major_generation: 3
-generation: 3.12
+generation:
+  major: 3
+  display: '3.12'
+  sort: 3012
 revised-date: 2013-06-27
 
 father: 1648-pierre-hogue

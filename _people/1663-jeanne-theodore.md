@@ -5,8 +5,10 @@ name: 'Jeanne Theodore'
 full-name:
 alt-names: []
 alt-spelling: []
-major_generation:
 generation:
+  major:
+  display:
+  sort:
 revised-date: 2013-05-11
 
 father: 'Michel Theodore dit Gilles'

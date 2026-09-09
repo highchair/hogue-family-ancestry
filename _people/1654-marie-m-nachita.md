@@ -5,8 +5,10 @@ name: 'Marie M. Nachita'
 full-name: 'Marie Madeline Nachita'
 alt-names: [ 'Marie Madeleine Catherine Nachita' ]
 alt-spelling: []
-major_generation:
 generation:
+  major:
+  display:
+  sort:
 revised-date: 2013-05-11
 
 father:

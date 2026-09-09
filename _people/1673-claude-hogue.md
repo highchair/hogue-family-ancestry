@@ -5,8 +5,10 @@ name: 'Claude Hogue'
 full-name:
 alt-names: []
 alt-spelling: []
-major_generation: 3
-generation: 3.1
+generation:
+  major: 3
+  display: 3.1
+  sort: 3001
 revised-date: 2013-03-27
 
 father: 1648-pierre-hogue

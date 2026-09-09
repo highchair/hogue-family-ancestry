@@ -5,8 +5,10 @@ name: 'Pierre Hogue dit St. Malo'
 full-name:
 alt-names: [ 'Pierre Hogue' ]
 alt-spelling: []
-major_generation: 2
-generation: 2.1
+generation:
+  major: 2
+  display: 2.1
+  sort: 2001
 revised-date: 2013-05-11
 
 father: 1625-jean-hogue

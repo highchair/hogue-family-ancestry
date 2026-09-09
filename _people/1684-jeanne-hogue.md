@@ -5,8 +5,10 @@ name: 'Jeanne Hogue'
 full-name:
 alt-names: []
 alt-spelling: []
-major_generation: 3
-generation: 3.6
+generation:
+  major: 3
+  display: 3.6
+  sort: 3006
 revised-date: 2013-06-27
 
 father: 1648-pierre-hogue
