@@ -5,8 +5,10 @@ name: 'M. Anne Hogue'
 full-name: 'Marie Anne Hogue'
 alt-names: []
 alt-spelling: []
-major_generation: 5
-generation: 5.1
+generation:
+  major: 5
+  display: 5.1
+  sort: 5001
 revised-date: 2013-12-23
 
 born:

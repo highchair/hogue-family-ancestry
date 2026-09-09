@@ -5,8 +5,10 @@ name: 'Jean Baptiste Amable Hogue'
 full-name:
 alt-names: []
 alt-spelling: []
-major_generation: 5
-generation: 5.3
+generation:
+  major: 5
+  display: 5.3
+  sort: 5003
 revised-date: 2013-12-23
 
 born:

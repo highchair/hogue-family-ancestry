@@ -5,8 +5,10 @@ name: 'M. Louise Amable Hogue'
 full-name: 'Marie Louise Amable Hogue'
 alt-names: []
 alt-spelling: []
-major_generation: 5
-generation: 5.8
+generation:
+  major: 5
+  display: 5.8
+  sort: 5008
 revised-date: 2013-12-23
 
 born:

@@ -5,8 +5,10 @@ name: 'M. Amable Hogue'
 full-name: 'Marie Amable Hogue'
 alt-names: []
 alt-spelling: []
-major_generation: 5
-generation: 5.6
+generation:
+  major: 5
+  display: 5.6
+  sort: 5006
 revised-date: 2013-12-23
 
 born:

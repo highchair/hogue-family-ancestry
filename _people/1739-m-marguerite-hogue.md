@@ -5,8 +5,10 @@ name: 'M. Marguerite Hogue'
 full-name: 'Marie Marguerite Hogue'
 alt-names: []
 alt-spelling: []
-major_generation: 5
-generation: 5.2
+generation:
+  major: 5
+  display: 5.2
+  sort: 5002
 revised-date: 2013-12-23
 
 born:

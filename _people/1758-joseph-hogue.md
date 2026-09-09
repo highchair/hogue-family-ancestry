@@ -7,6 +7,10 @@ alt-names: []
 alt-spelling: []
 major_generation: 5
 generation: 5.X
+generation:
+  major: 5
+  display: '5.X'
+  sort: 5012
 revised-date: 2013-12-23
 
 born:

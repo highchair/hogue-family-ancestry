@@ -5,8 +5,10 @@ name: 'M. Josephe Hogue'
 full-name: 'Marie Joseph(t)e Hogue'
 alt-names: []
 alt-spelling: []
-major_generation: 5
-generation: 5.7
+generation:
+  major: 5
+  display: 5.7
+  sort: 5007
 revised-date: 2013-12-23
 
 born:

@@ -5,8 +5,10 @@ name: 'Gabriel Hogue'
 full-name:
 alt-names: []
 alt-spelling: []
-major_generation: 5
-generation: 5.11
+generation:
+  major: 5
+  display: 5.11
+  sort: 5011
 revised-date: 2013-12-23
 
 born:
