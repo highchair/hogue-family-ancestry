@@ -5,8 +5,10 @@ name: 'Roger Hogue'
 full-name: 'Roger Andre Hogue'
 alt-names: [] # Maiden names
 alt-spelling: [] # Variations in spelling
-major_generation: 11
-generation: 11.34
+generation:
+  major: 11
+  display: '11.34'
+  sort: 11034
 revised-date: 2016-12-21
 
 born:

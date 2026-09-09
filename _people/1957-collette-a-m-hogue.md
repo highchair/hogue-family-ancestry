@@ -5,8 +5,10 @@ name: 'Collette Hogue'
 full-name: 'Collette Andre Marie Hogue'
 alt-names: [] # Maiden names
 alt-spelling: [] # Variations in spelling
-major_generation: 11
-generation: 11.36
+generation:
+  major: 11
+  display: '11.36'
+  sort: 11036
 revised-date: 2016-12-21
 
 born:

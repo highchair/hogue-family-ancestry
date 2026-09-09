@@ -5,8 +5,10 @@ name: 'Albert Joseph Hogue'
 full-name: 'Albert Joseph Noel Hogue'
 alt-names: [] # Maiden names
 alt-spelling: [] # Variations in spelling
-major_generation: 9
-generation: 9.24
+generation:
+  major: 9
+  display: '9.24'
+  sort: 9024
 revised-date: 2016-12-21
 
 born:

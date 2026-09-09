@@ -5,8 +5,10 @@ name: 'Francois Hogue'
 full-name:
 alt-names: [] # Maiden names
 alt-spelling: [] # Variations in spelling
-major_generation: 8
-generation: 8.17
+generation:
+  major: 8
+  display: '8.17'
+  sort: 8017
 revised-date: 2016-09-20
 
 born:

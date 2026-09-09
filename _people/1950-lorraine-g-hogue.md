@@ -5,8 +5,10 @@ name: 'Lorraine Hogue-Kanz'
 full-name: 'Lorraine Gloria Hogue-Kanz'
 alt-names: [] # Maiden names
 alt-spelling: [] # Variations in spelling
-major_generation: 11
-generation: 11.33
+generation:
+  major: 11
+  display: '11.32'
+  sort: 11032
 revised-date: 2016-12-21
 
 born:

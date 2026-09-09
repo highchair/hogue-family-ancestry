@@ -7,6 +7,10 @@ alt-names: []
 alt-spelling: []
 major_generation: 7
 generation: 7.7
+generation:
+  major: 7
+  display: '7.7'
+  sort: 7007
 revised-date: 2013-12-23
 
 born:

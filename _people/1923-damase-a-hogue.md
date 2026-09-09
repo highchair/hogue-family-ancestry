@@ -5,8 +5,10 @@ name: 'Damase A. Hogue'
 full-name: 'Damase Andre Hogue'
 alt-names: [] # Maiden names
 alt-spelling: [] # Variations in spelling
-major_generation: 10
-generation: 10.27
+generation:
+  major: 10
+  display: '10.27'
+  sort: 10027
 revised-date: 2016-12-21
 
 born: 

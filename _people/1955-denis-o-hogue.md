@@ -5,8 +5,10 @@ name: 'Denis Hogue'
 full-name: 'Denis Oscar Hogue'
 alt-names: [] # Maiden names
 alt-spelling: [] # Variations in spelling
-major_generation: 11
-generation: 11.35
+generation:
+  major: 11
+  display: '11.35'
+  sort: 11035
 revised-date: 2016-12-21
 
 born:

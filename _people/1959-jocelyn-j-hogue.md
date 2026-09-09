@@ -5,8 +5,10 @@ name: 'Jocelyn Hogue'
 full-name: 'Jocelyn Jeanne Hogue'
 alt-names: [] # Maiden names
 alt-spelling: [] # Variations in spelling
-major_generation: 11
-generation: 11.37
+generation:
+  major: 11
+  display: '11.37'
+  sort: 11037
 revised-date: 2016-12-21
 
 born:
