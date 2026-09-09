@@ -32,7 +32,7 @@ partners:
     union:
     union-date: 1772-09-14
     union-location: 'St. Charles-sur-Richelieu, Quebec, Canada'
-    spouse-parents: 'daughter of Jean Baptiste Benoit & Marie Anne Gipoulous (Gipoulon)'
+    spouse-parents: 'daughter of Jean Baptiste Benoit & M. Anne Gipoulous (Gipoulon)'
     spouse-born: 1751-12-28
     spouse-born-location: 'St. Charles-sur-Richelieu, Quebec, Canada (bap.)'
     spouse-death:
