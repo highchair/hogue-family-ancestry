@@ -5,8 +5,10 @@ name: 'M. Madeleine Hogue'
 full-name: 'Marie Madeleine Hogue'
 alt-names: []
 alt-spelling: [ 'M. Magdelaine Hogue' ]
-major_generation: 6
-generation: 6.19
+generation:
+  major: 6
+  display: 6.19
+  sort: 6019
 revised-date: 2014-07-01
 
 born:

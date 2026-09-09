@@ -3,7 +3,7 @@ layout: default
 ---
 
 {%- assign posts = site.posts | sort: date -%}
-{%- assign people = site.people | sort: major_generation -%}
+{%- assign people = site.people | sort: 'generation.sort' -%}
 
 <h1>{{ site.title }}</h1>
 

@@ -5,8 +5,10 @@ name: 'M. Angele Hogue'
 full-name: 'Marie Angele Hogue'
 alt-names: [ 'M. Angelique Hogue' ]
 alt-spelling: []
-major_generation: 6
-generation: '6.20'
+generation:
+  major: 6
+  display: '6.20'
+  sort: 6020
 revised-date: 2014-07-01
 
 born:

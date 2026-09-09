@@ -5,8 +5,10 @@ name: 'Jean Baptiste Hogue'
 full-name:
 alt-names: []
 alt-spelling: []
-major_generation: 6
-generation: 6.12
+generation:
+  major: 6
+  display: 6.12
+  sort: 6012
 revised-date: 2014-07-01
 
 born:

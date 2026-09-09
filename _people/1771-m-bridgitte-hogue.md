@@ -5,8 +5,10 @@ name: 'M. Bridgitte Hogue'
 full-name: 'Marie Bridgitte Hogue'
 alt-names: []
 alt-spelling: []
-major_generation: 6
-generation: 6.7
+generation:
+  major: 6
+  display: 6.7
+  sort: 6007
 revised-date: 2014-07-01
 
 born:

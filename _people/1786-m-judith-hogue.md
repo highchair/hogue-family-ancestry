@@ -5,8 +5,10 @@ name: 'M. Judith Hogue'
 full-name: 'Marie Judith Hogue'
 alt-names: []
 alt-spelling: []
-major_generation: 6
-generation: 6.15
+generation:
+  major: 6
+  display: 6.15
+  sort: 6015
 revised-date: 2014-07-01
 
 born:

@@ -5,8 +5,10 @@ name: 'M. Louise Hogue'
 full-name: 'Marie Louise Hogue'
 alt-names: []
 alt-spelling: []
-major_generation: 6
-generation: 6.16
+generation:
+  major: 6
+  display: 6.16
+  sort: 6016
 revised-date: 2014-07-01
 
 born:
