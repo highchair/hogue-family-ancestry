@@ -5,8 +5,10 @@ name: 'M. Madeleine Hogue'
 full-name: 'Marie Madeleine Hogue'
 alt-names: []
 alt-spelling: []
-major_generation: 4
-generation: 4.2
+generation:
+  major: 4
+  display: 4.2
+  sort: 4002
 revised-date: 2013-12-23
 
 father: 1680-jean-b-hogue

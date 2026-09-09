@@ -5,8 +5,10 @@ name: 'Francois Hogue'
 full-name:
 alt-names: []
 alt-spelling: []
-major_generation: 4
-generation: 4.5
+generation:
+  major: 4
+  display: 4.5
+  sort: 4005
 revised-date: 2013-12-23
 
 born:

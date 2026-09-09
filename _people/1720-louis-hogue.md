@@ -5,8 +5,10 @@ name: 'Louis Hogue'
 full-name:
 alt-names: []
 alt-spelling: []
-major_generation: 4
-generation: 4.8
+generation:
+  major: 4
+  display: 4.8
+  sort: 4008
 revised-date: 2013-12-23
 
 born:

@@ -5,8 +5,10 @@ name: 'Joseph Hogue'
 full-name:
 alt-names: []
 alt-spelling: []
-major_generation: 4
-generation: 4.4
+generation:
+  major: 4
+  display: 4.4
+  sort: 4004
 revised-date: 2013-12-23
 
 born: 

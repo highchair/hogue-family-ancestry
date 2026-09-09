@@ -5,8 +5,10 @@ name: 'M. Elisabeth Hogue'
 full-name: 'Marie Elisabeth Hogue'
 alt-names: []
 alt-spelling: []
-major_generation: 4
-generation: 4.9
+generation:
+  major: 4
+  display: 4.9
+  sort: 4009
 revised-date: 2013-12-23
 
 born:

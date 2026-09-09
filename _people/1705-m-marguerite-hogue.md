@@ -5,8 +5,10 @@ name: 'M. Marguerite Hogue'
 full-name: 'Marie Marguerite Hogue'
 alt-names: []
 alt-spelling: []
-major_generation: 4
-generation: 4.1
+generation:
+  major: 4
+  display: 4.1
+  sort: 4001
 revised-date: 2013-12-23
 
 father: 1680-jean-b-hogue

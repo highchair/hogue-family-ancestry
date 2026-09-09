@@ -5,8 +5,10 @@ name: 'M. Genevieve Hogue'
 full-name: 'Marie Genevieve Hogue'
 alt-names: []
 alt-spelling: []
-major_generation: 4
-generation: 4.7
+generation:
+  major: 4
+  display: 4.7
+  sort: 4007
 revised-date: 2013-12-23
 
 born:
