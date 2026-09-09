@@ -5,8 +5,10 @@ name: ''
 full-name:
 alt-names: []
 alt-spelling: []
-major_generation:
 generation:
+  major:
+  display: ''
+  sort:
 revised-date:
 
 born:

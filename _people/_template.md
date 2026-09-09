@@ -5,8 +5,12 @@ name: ''
 full-name:
 alt-names: [] # Maiden names
 alt-spelling: [] # Variations in spelling
-major_generation: # Single digit, i.e. 3
-generation: # Decimal, i.e. 3.1
+major_generation:
+minor_generation:
+generation:
+  major: # Single digit, i.e. 3
+  display: '' # Decimal, i.e. 3.15
+  sort: # Thousands, i.e. 3015
 revised-date: # Last time this information was updated
 
 # If only the baptism date exists, we use that for an approximate birth date
