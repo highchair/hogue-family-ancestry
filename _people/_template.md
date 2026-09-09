@@ -46,7 +46,7 @@ partners:
     spouse-born:
     spouse-born-location:
     spouse-death:
-    spouse-buried: 
+    spouse-buried:
 
 ---
 
