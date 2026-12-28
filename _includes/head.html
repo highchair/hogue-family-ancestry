@@ -11,58 +11,17 @@
   {% assign head-title = site.title | append: ' | ' | append: site.title %}
 {%- endif -%}
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Khula:wght@400;700&display=swap" rel="stylesheet">
+{%- if page.generation.major == 1 or page.generation.major == 2 or page.generation.major == 3 or page.generation.major == 4 -%}
+<link href="https://fonts.googleapis.com/css2?family=Homemade+Apple&display=swap" rel="stylesheet">
+{%- endif -%}
+<link rel="stylesheet" type="text/css" href="/assets/css/style.css">
+{% comment %}<link href="/feed.xml" type="application/rss+xml" rel="alternate" title="Latest 12 updated Properties (RSS/Atom)">
+<link href="/anecdotes.xml" type="application/rss+xml" rel="alternate" title="Latest 24 anecdotes (RSS/Atom)">{% endcomment %}
 <title>{{ head-title }}</title>
-<style>
-  body {
-    font: normal 100%/1.5 sans-serif;
-    margin: 4vw;
-    max-width: 50rem;
-  }
-
-  ul.no-decoration, ol.no-decoration {
-    list-style-type: none;
-    margin-inline-start: 0;
-    padding-inline-start: 0;
-  }
-
-  /*dl*/ .person__metadata {
-    display: grid;
-    grid-template-columns: 1fr 3fr;
-    grid-template-rows: auto;
-
-    dt, dd {
-      border: 1px solid #d0d0d0;
-      display: block;
-      padding: 0.5rem 0.75rem 0.4rem;
-      margin: 0 0 -1px -1px;
-    }
-    dt {
-      font-weight: bold;
-    }
-  }
-
-  /*dl*/ .person__rels {
-    h4 + ol {
-      margin-block-start: -1rem;
-      margin-block-end: 1.5rem;
-    }
-  }
-
-  .gallery {
-    position: relative;
-    width: 90vw;
-    overflow-y: scroll;
-
-    ul {
-      display: flex;
-      flex-flow: row nowrap;
-    }
-
-    figure img {
-      max-height: 80vh;
-    }
-  }
-</style>
 {%- if page.layout == 'person' -%}
   {% include schema.html %}
 {%- endif -%}

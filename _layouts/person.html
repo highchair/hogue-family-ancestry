@@ -65,39 +65,42 @@ layout: default
   {% assign mother_name = mother[0].name %}
 {%- endif -%}
 
-<header class="person__header">
+<header class="person__header{% if page.generation.major %} gen__{{ page.generation.major }}{% endif %}">
   <h1 class="person__title" data-name="{{ person_name }}">{{ person_name }}</h1>
   {% if page.alt-names.size > 0 %}<p>Also known as: {% for alt in page.alt-names %}{% unless forloop.first %}, {% endunless %}{{ alt }}{% endfor %}</p>{% endif %}
   {% if page.alt-spelling.size > 0 %}<p>Alternate spelling(s): {% for spell in page.alt-spelling %}{% unless forloop.first %}, {% endunless %}{{ spell }}{% endfor %}</p>{% endif %}
-</header>
-<dl class="person__metadata">
-{%- if page.generation -%}
-  <dt>Generation</dt>
-  <dd>Hogue family generation number {{ page.generation.display }}</dd>
-{%- endif -%}
-{%- if page.born.date or page.baptized.date -%}
-  <dt>{% if page.born.date %}Born{% endif %}{% if page.born.date %}{% if page.baptized.date or page.baptized.location %} / {% endif %}{% endif %}{% if page.baptized.date or page.baptized.location %}Baptized{% endif %}</dt>
-  <dd data-birth-date="{{ person_born }}" data-birth-place="{{ person_born_location }}">{% if page.born.date %}{{ page.born.date | date: "%e %B %Y" }}{% endif %}{% if page.born.location %}, {{ page.born.location }}{% endif %}{% if page.born.date %}{% if page.baptized.date or page.baptized.location %} / {% endif %}{% endif %}{{ page.baptized.date | date: "%e %B %Y" }}{% if page.baptized.date and page.baptized.location %}, {% endif %}{% if page.baptized.location %}{{ page.baptized.location }}{% endif %}</dd>
-{%- endif -%}
-{%- if page.death.date or page.buried.date -%}
-  {%- if page.death.date == 'living' -%}
-    {%- if page.born.date -%}
-      <dt>Living</dt>
-      <dd>{% include snippets/person-age.html string=page %} years old</dd>
-    {%- endif -%}
-  {%- else -%}
-  <dt>{% if page.death.date %}Died{% endif %}{% if page.death.date and page.buried.date %} / {% endif %}{% if page.buried.date %}Buried{% endif %}{% if page.age-at-death %} / Age{% endif %}</dt>
-  <dd data-death-date="{{ person_died }}" data-death-place="{{ person_died_location }}">{{ page.death.date | date: "%e %B %Y" }}{% if page.death.location %}, {{ page.death.location }}{% endif %}{% if page.buried.date %} / {{ page.buried.date | date: "%e %B %Y" }}{% if page.buried.location %}, {{ page.buried.location }}{% endif %}{% endif %}{% if page.age-at-death %} — Age {{ page.age-at-death }}{% endif %}</dd>
-  {%- endif -%}
-{%- endif -%}
-</dl>
 
-<h2>Relationships</h2>
-<dl class="person__rels person__parents">
-  <dt><h3>Parents</h3></dt>
+  <dl class="person__dl person__metadata">
+  {%- if page.generation -%}
+    <dt>Generation</dt>
+    <dd>Hogue family generation number <span class="gen__num">{{ page.generation.display }}</span></dd>
+  {%- endif -%}
+  {%- if page.born.date or page.baptized.date -%}
+    <dt>{% if page.born.date %}Born{% endif %}{% if page.born.date %}{% if page.baptized.date or page.baptized.location %} / {% endif %}{% endif %}{% if page.baptized.date or page.baptized.location %}Baptized{% endif %}</dt>
+    <dd data-birth-date="{{ person_born }}" data-birth-place="{{ person_born_location }}">{% if page.born.date %}{{ page.born.date | date: "%e %B %Y" }}{% endif %}{% if page.born.location %}, {{ page.born.location }}{% endif %}{% if page.born.date %}{% if page.baptized.date or page.baptized.location %} / {% endif %}{% endif %}{{ page.baptized.date | date: "%e %B %Y" }}{% if page.baptized.date and page.baptized.location %}, {% endif %}{% if page.baptized.location %}{{ page.baptized.location }}{% endif %}</dd>
+  {%- endif -%}
+  {%- if page.death.date or page.buried.date -%}
+    {%- if page.death.date == 'living' -%}
+      {%- if page.born.date -%}
+        <dt>Living</dt>
+        <dd>{% include snippets/person-age.html string=page %} years old</dd>
+      {%- endif -%}
+    {%- else -%}
+    <dt>{% if page.death.date %}Died{% endif %}{% if page.death.date and page.buried.date %} / {% endif %}{% if page.buried.date %}Buried{% endif %}{% if page.age-at-death %} / Age{% endif %}</dt>
+    <dd data-death-date="{{ person_died }}" data-death-place="{{ person_died_location }}">{{ page.death.date | date: "%e %B %Y" }}{% if page.death.location %}, {{ page.death.location }}{% endif %}{% if page.buried.date %} / {{ page.buried.date | date: "%e %B %Y" }}{% if page.buried.location %}, {{ page.buried.location }}{% endif %}{% endif %}{% if page.age-at-death %} — Age {{ page.age-at-death }}{% endif %}</dd>
+    {%- endif -%}
+  {%- endif -%}
+  </dl>
+</header>
+
+<h2 class="person__header">Relationships</h2>
+
+<dl class="person__dl person__rels">
+{% if page.father or page.mother %}
+  <dt>Parent{% if page.father and page.mother %}s{% endif %}</dt>
   {% if page.father %}<dd data-parent="{{ father_name }}" {% if father[0].name %}data-parent-id="{{ father[0].slug }}"{% endif %}>{% include snippets/person-link.html string=page.father %}</dd>{% else %}<dd>Father unknown</dd>{% endif %}
   {% if page.mother %}<dd data-parent="{{ mother_name }}" {% if mother[0].name %}data-parent-id="{{ mother[0].slug }}"{% endif %}>{% include snippets/person-link.html string=page.mother %}</dd>{% else %}<dd>Mother unknown</dd>{% endif %}
-</dl>
+{% endif %}
 {% comment %}
 
   Children of partnerships are stored in data.children
@@ -111,34 +114,36 @@ layout: default
     {%- assign siblings = siblings | push: partner -%}
   {%- endif -%}
 {%- endfor -%}
-{%- if siblings.size > 0 -%}
-<details class="rhythm">
-  <summary><h4 style="display: inline;">Siblings{% if siblings.size > 1 %} and Step-siblings{% endif %}</h4></summary>
-  <ul class="person__rels person__siblings">
+{%- if siblings.size > 1 -%}
+  <dt>Siblings{% if siblings.size > 1 %} and Step-siblings{% endif %}</dt>
+  <dd>
+    <ul role="list" class="person__siblings">
   {%- for sib in siblings -%}
     {%- for child in sib.children -%}
       <li>{{ child.generation }} {% if child.child == page.slug %}<s aria-current="page">{% endif %}{% include snippets/person-link.html string=child.child %}{% if child.child == page.slug %}</s>{% endif %}</li>
     {%- endfor -%}
   {%- endfor -%}
-  </ul>
-</details>
+    </ul>
+  </dd>
 {%- endif -%}
+</dl>
 
 {%- comment -%}
   Partners: Loop over one or more and output bio information if available
 {%- endcomment -%}
-<dl class="person__rels person__partners">
 {%- if page.partners.size > 0 -%}
   {%- for partner in page.partners -%}
     {%- assign found_partner = site.people | where: 'slug', partner.spouse -%}
     {%- assign union = site.data.children | where: 'partnership', partner.union -%}
     {%- if forloop.first -%}
-      <dt><h3>Partners{% if union[0].children .size > 0 %} and Children{% endif %}</h3></dt>
-    {%- endif -%}
+<h3 class="person__header">Partners{% if union[0].children .size > 0 %} and Children{% endif %}</h3>
+<dl class="person__rels person__partners">
+    {%- endif -%}{% comment %} End forloop.first {% endcomment %}
+    <dt>Partner</dt>
     <dd>
-      <h4>{% include snippets/person-link.html string=partner.spouse %}</h4>
+      <h4 class="person__header">{% include snippets/person-link.html string=partner.spouse %}</h4>
       {%- if partner.spouse-parents or partner.spouse-born or union[0].union-date or partner.spouse-death -%}
-      <dl class="person__metadata">
+      <dl class="person__dl person__partner__metadata">
         {%- if partner.spouse-parents -%}<dt>Parents</dt><dd>{{ partner.spouse-parents }}</dd>{%- endif -%}
         {%- if partner.spouse-born -%}<dt>Born</dt><dd>{{ partner.spouse-born | date: "%e %B %Y" }}{% if partner.spouse-born-location %}, {{ partner.spouse-born-location }}{% endif %}</dd>{%- endif -%}
         {%- if union[0].union-date -%}
@@ -147,31 +152,30 @@ layout: default
           {%- if partner.union-date -%}
             <dt>Marriage</dt><dd>{{ partner.union-date | date: "%e %B %Y" }}{% if partner.union-location %}, {{ partner.union-location }}{% endif %}</dd>
           {%- endif -%}
-        {%- endif -%}
+        {%- endif -%}{% comment %} End union[0].union-date {% endcomment %}
         {%- if partner.spouse-death -%}
           <dt>{% if partner.spouse-death %}Died{% endif %}{% if partner.spouse-death and partner.spouse-buried %} / {% endif %}{% if partner.spouse-buried %}Buried{% endif %}</dt>
           <dd>{{ partner.spouse-death | date: "%e %B %Y" }}{% if partner.spouse-buried %}, {{ partner.spouse-buried }}{% endif %}</dd>
-        {%- endif -%}
-      </dl>
-      {%- endif -%}
+        {%- endif -%}{% comment %} End partner.spouse-death {% endcomment %}
+      {%- endif -%}{% comment %} End partner.spouse-parents or partner.spouse-born or union[0].union-date or partner.spouse-death {% endcomment %}
       {%- comment -%}
         Children are stored in the data file and use a unique key combination of father and mother
       {%- endcomment -%}
       {%- if union[0] -%}
         {%- for child in union[0].children -%}
           {%- if forloop.first -%}
-            <h5>Children</h5><ol>
+            <dt>Children</dt>
+            <ol>
           {%- endif -%}
-          <li>{% include snippets/person-link.html string=child.child %}</li>
+              <li>{% include snippets/person-link.html string=child.child %}</li>
         {%- endfor -%}
             </ol>
       {%- endif -%}
+      </dl>
     </dd>
-  {%- endfor -%}
+  {%- endfor -%}{% comment %} End partner in page.partners {% endcomment %}
 {%- endif -%}
 </dl>
-
-<hr />
 
 {%- assign father_media = site.media | where_exp: "item", "item.people contains page.slug" -%}
 {%- assign mother_media = "" | split: "" -%}
@@ -182,12 +186,13 @@ layout: default
 {%- assign media_items = father_media | concat: mother_media | uniq | sort: "date" -%}
 {%- if media_items.size > 0 -%}
 <div class="gallery">
+  <h2 class="person__header">Images & Media</h2>
   <ul class="no-decoration">
 {%- for media in media_items -%}
   <li><figure>
     <img src="{{ site.media_source }}{{ media.media }}" alt="" />
     <figcaption>
-      <dl>
+      <dl class="person__definition">
         <dt>Caption</dt>
         <dd>{{ media.caption }}</dd>
       {%- if media.location -%}
@@ -204,14 +209,15 @@ layout: default
   </ul>
 </div>
 
-<hr />
-
 {%- endif -%}
+<section class="person__content v-rhythm">
 {{ page.content }}
+</section>
 
 <hr />
+
 {%- if page.timeline.size > 0 -%}
-  <h2>Timeline</h2>
+  <h2 class="person__header">Timeline</h2>
   <dl class="person__metadata">
   {%- for item in page.timeline -%}
     <dt class="{{ item.event }}">{{ item.date | date: "%e %B %Y" }}</dt>
@@ -224,7 +230,7 @@ layout: default
   <hr />
 {%- endif -%}
 {%- if page.father and page.mother -%}
-  <h2>Lineage</h2>
+  <h2 class="person__header">Lineage</h2>
   <ol class="person__lineage" reversed>
   {% comment %} This currently loops 18 generations deep {% endcomment %}
   {%- for counter in (0..17) -%}
@@ -241,7 +247,7 @@ layout: default
     {%- endif -%}
 
     {%- if father[0].name -%}
-      <li>{% if child.slug == page.slug %}{{ child.generation }} {{ child.name }}{% else %}{% include snippets/person-link.html string=child.slug %}{% endif %}, child of {{ father[0].name }}{% if mother[0].name %} and {{ mother[0].name }}{% else %} and {{ child.mother }}{% endif %}</li>
+      <li>{% if child.slug == page.slug %}{{ child.generation.display }} {{ child.name }}{% else %}{% include snippets/person-link.html string=child.slug %}{% endif %}, child of {{ father[0].name }}{% if mother[0].name %} and {{ mother[0].name }}{% else %} and {{ child.mother }}{% endif %}</li>
     {%- else -%}
       <li>{% include snippets/person-link.html string=child.slug %}</li>
       {% break %}
@@ -263,3 +269,11 @@ layout: default
   </p>
   <p><small><i>Previous and Next are ordered by birth year, not generation number.</i></small></p>
 </nav>
+{%- if page.generation.major == 1 or page.generation.major == 2 or page.generation.major == 3 or page.generation.major == 4 -%}
+<svg>
+  <filter id="wavy2">
+    <feTurbulence x="0" y="0" baseFrequency="0.02" numOctaves="5" seed="1" />
+    <feDisplacementMap in="SourceGraphic" scale="15" />
+  </filter>
+</svg>
+{%- endif -%}

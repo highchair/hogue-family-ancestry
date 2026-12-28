@@ -1,7 +1,8 @@
 <!doctype HTML>
 <html lang="en">
 
-  {% include head.html %}
+{% include head.html %}
+
 {%- if page.slug == "family-tree" -%}
   <style>
     body {
@@ -117,10 +118,12 @@
 {%- endif -%}
   <body class="no-js{% if page.layout %} l-{{ page.layout }}{% endif %}">
     <div id="page-top" class="l">
-      <!--<a href="#content" class="u__sr-only u__sr-only--focusable skip-link">Skip to Content</a>-->
+      <header class="l__header">
+        <a href="#content" class="sr-only sr-only--focusable skip-link">Skip to Content</a>
 
-      {% include navigation.html %}
+        {% include navigation.html %}
 
+      </header>
       <main class="l__main">
         <article id="content" tabindex="-1">
 
@@ -134,6 +137,7 @@
     </div>
 
     {% include scripts.html %}
+
   {%- if page.slug == "family-tree" -%}
     <script src="/assets/js/d3.js"></script>
     <script src="/assets/js/family-tree.js"></script>
