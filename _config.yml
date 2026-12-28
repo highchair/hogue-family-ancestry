@@ -25,7 +25,7 @@ url: "http://127.0.0.1:6040" # the base hostname & protocol for your site, e.g. 
 prod_url: "https://hogue-family-tree.highchairdesign.com"
 destination: _site/
 
-media_source: '/media/'
+media_source: '/assets/media/'
 
 # Build settings
 markdown: kramdown
@@ -73,3 +73,7 @@ exclude:
   - LICENSE
   - README.md
   - sources
+
+keep_files:
+  - .git
+  - assets/media
