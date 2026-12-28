@@ -187,7 +187,7 @@ layout: default
 {%- if media_items.size > 0 -%}
 <div class="gallery">
   <h2 class="person__header">Images & Media</h2>
-  <ul class="no-decoration">
+  <ul role="list">
 {%- for media in media_items -%}
   <li><figure>
     <img src="{{ site.media_source }}{{ media.media }}" alt="" />
