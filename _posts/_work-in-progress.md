@@ -15,9 +15,10 @@ Gen 8.17 Francois Hogue (b. 1846) is the first to move to Woonsocket, RI from Ca
 
 Union of 1709-jean-b-hogue Marie Marguerite Brasseau has two children die in 1776, Marie Amable and Toussaint. Could they have ben working with the army supporting the revolution?
 
-Possible inter-woven marriages:
+Possible inter-woven families by marriage:
 + 1735-m-anne-hogue marries a son of Jean Baptiste Loiselle and Marie Anne Beaudry; 1739-m-margeurite-hogue marries Prudent Beaudry, son of Jean Baptiste Beaudry and Marie Madeleine Bougret.
-
++ 1739-m-marguerite-hogue and 1744-m-amable-hogue both marry a Beaudry, with the same parents
++ 1745-m-josephe-hogue and 1748-m-louise-amable-hogue both marry a Deslandes Champigny, with the same parents
 
 Bernadette Hogue, born 1876, lives to be 100 years old
 
