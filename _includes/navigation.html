@@ -1,6 +1,6 @@
 <nav aria-label="Primary">
+  <a href="{% link index.html %}"{% if page.url == '/' %} aria-current="true"{% endif %}>Hogue Family</a>
   <ul role="list">
-    {% unless page.url == '/' %}<li><a href="{% link index.html %}">Home</a></li>{% endunless %}
     <li><a href="#">Stories</a></li>
     <li><a href="#">Photos</a></li>
   </ul>
