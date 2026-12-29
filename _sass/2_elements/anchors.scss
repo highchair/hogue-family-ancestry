@@ -1,0 +1,33 @@
+a {
+  color: var(--c-link-fg);
+  font-weight: var(--fw-sans-custom-bold);
+  text-decoration: underline;
+  text-decoration-skip-ink: auto; // Reset
+  transition: var(--transition-default);
+
+  &:hover,
+  &:focus {
+    color: var(--c-base-fg);
+    text-decoration: underline;
+  }
+
+  &:focus {
+    outline: 2px dashed var(--c-link-fg);
+    outline-offset: 2px;
+  }
+
+  nav & {
+    display: block;
+    text-decoration: none;
+  }
+}
+
+.skip-link:active,
+.skip-link:focus,
+.skip-link:focus-within {
+  background-color: var(--c-accent-bg);
+  color: var(--c-accent-fg);
+  display: block;
+  padding: 0.5em 1em;
+  text-align: center;
+}

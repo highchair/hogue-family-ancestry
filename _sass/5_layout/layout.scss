@@ -1,0 +1,14 @@
+.l {
+
+  &__header {
+    padding-block: calc(var(--gs-b) * 0.5);
+  }
+
+  &__main {
+    padding: var(--gs-b) var(--gs-i);
+  }
+
+  &__footer {
+    padding-block: var(--gs-b) var(--gs-i);
+  }
+}

@@ -1,0 +1,104 @@
+:root {
+
+  /*
+  .khula-light {
+    font-family: "Khula", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+  }
+  .khula-bold {
+    font-family: "Khula", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+  }
+  .instrument-serif-regular {
+    font-family: "Instrument Serif", serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+  .instrument-serif-regular-italic {
+    font-family: "Instrument Serif", serif;
+    font-weight: 400;
+    font-style: italic;
+  }
+  */
+  // Font families
+  --ff-sans-custom: 'Khula';
+  --fw-sans-custom-light: 400;
+  --fw-sans-custom-bold: 700;
+  --ff-serif-custom: 'Instrument Serif';
+  --fw-serif-custom-normal: 400;
+  --fs-serif-custom-normal: normal;
+  --fs-serif-custom-italic: italic;
+
+  --ff-sans: var(--ff-sans-custom), sans-serif;
+  --ff-serif: var(--ff-serif-custom), serif;
+
+  // Line-heights
+  --lh-tight: 1.125;
+  --lh-base: 1.5;
+  --lh-loose: 1.625;
+
+  --v-rhythm: 1lh;
+
+  // Letter spacing
+  --ls-loose: 0.0625em;
+  --ls-base: 0.03125em;
+
+  // Type sizes
+  /* @link https://utopia.fyi/type/calculator?c=480,18,1.2,1200,21,1.25,6,1,&s=0.75|0.5|0.25,1.5|2|3|4|6,s-l&g=s,l,xl,12 */
+  --fts-sm: clamp(1rem, 0.8625rem + 0.25vw, 1.125rem);
+  --fts-base: clamp(1.125rem, 1rem + 0.4167vw, 1.3125rem);
+  --fts-h5: clamp(1.35rem, 1.1563rem + 0.6458vw, 1.6406rem);
+  --fts-h4: clamp(1.62rem, 1.3328rem + 0.9573vw, 2.0508rem);
+  --fts-h3: clamp(1.944rem, 1.531rem + 1.3766vw, 2.5635rem);
+  --fts-h2: clamp(2.3328rem, 1.7518rem + 1.9368vw, 3.2043rem);
+  --fts-h1: clamp(2.7994rem, 1.9953rem + 2.6802vw, 4.0054rem);
+  --fts-display: clamp(3.3592rem, 2.2609rem + 3.6612vw, 5.0068rem);
+
+  // Spacing
+  --space-2xs: clamp(0.5625rem, 0.4792rem + 0.2778vw, 0.6875rem);
+  --space-xs: clamp(0.875rem, 0.7917rem + 0.2778vw, 1rem);
+  --space-s: clamp(1.125rem, 1rem + 0.4167vw, 1.3125rem);
+  --space-m: clamp(1.6875rem, 1.4792rem + 0.6944vw, 2rem);
+  --space-l: clamp(2.25rem, 2rem + 0.8333vw, 2.625rem);
+  --space-xl: clamp(3.375rem, 3rem + 1.25vw, 3.9375rem);
+  --space-2xl: clamp(4.5rem, 4rem + 1.6667vw, 5.25rem);
+
+  /* One-up pairs */
+  --space-2xs-xs: clamp(0.5625rem, 0.2708rem + 0.9722vw, 1rem);
+  --space-xs-s: clamp(0.875rem, 0.5833rem + 0.9722vw, 1.3125rem);
+  --space-s-m: clamp(1.125rem, 0.5417rem + 1.9444vw, 2rem);
+  --space-m-l: clamp(1.6875rem, 1.0625rem + 2.0833vw, 2.625rem);
+  --space-l-xl: clamp(2.25rem, 1.125rem + 3.75vw, 3.9375rem);
+  --space-xl-2xl: clamp(3.375rem, 2.125rem + 4.1667vw, 5.25rem);
+
+  /* Custom pairs */
+  --space-m-xl: clamp(1.6875rem, 0.1875rem + 5vw, 3.9375rem);
+
+  // Grid spacing
+  --gs-b: var(--space-m);
+  --gs-i: var(--space-s-m);
+  --gs-bs: var(--gs-b);
+  --gs-be: var(--gs-b);
+  --gs-is: var(--gs-i);
+  --gs-ie: var(--gs-i);
+  --gs-block: var(--gs-b);
+  --gs-inline: var(--gs-i);
+
+  // Colors
+  // Color tokens
+  --ct-white: #fff;
+  --ct-tone-lightest: #fff9f2;
+  --ct-tone-accent: #2c5745;
+  --ct-gray: #b8b8b8;
+  --ct-black: #1f1a10;
+
+  // Color elements
+  --c-base-bg: var(--ct-tone-lightest);
+  --c-base-fg: var(--ct-black);
+  --c-accent-bg: var(--ct-tone-accent);
+  --c-accent-fg: var(--ct-white);
+  --c-link-fg: var(--ct-tone-accent);
+  --c-border: var(--ct-gray);
+}

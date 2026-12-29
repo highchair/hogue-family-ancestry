@@ -1,0 +1,18 @@
+[aria-label='Primary'] {
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+  justify-content: space-between;
+
+  ul {
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    justify-content: flex-end;
+  }
+
+  a {
+    padding-block: calc(var(--gs-b) * 0.5);
+    padding-inline: var(--gs-i);
+  }
+}

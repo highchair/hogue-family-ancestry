@@ -1,0 +1,112 @@
+.person {
+
+  &__header {
+    margin-block-end: var(--v-rhythm);
+  }
+
+  /*dl*/ &__metadata {}
+
+  /*dl*/ &__dl {
+    margin-block: var(--v-rhythm);
+
+    &:not(.person__partner__metadata) {
+      border-block-end: 0.5px solid var(--c-border);
+      padding-block-end: calc( var(--gs-b) * 0.25 );
+    }
+
+    dt {
+      border-block-start: 0.5px solid var(--c-border);
+      margin-block-start: calc( var(--gs-b) * 0.25 );
+      padding-block: calc( var(--gs-b) * 0.5 ) calc( var(--gs-b) * 0.25 );
+    }
+  }
+
+  &__partners > dt:not(:first-child) {
+    padding-block-start: var(--gs-b);
+  }
+
+  /*dl*/ &__partner__metadata {
+    border-inline-start: 2px dotted var(--c-accent-bg);
+    margin-inline-start: calc( var(--gs-b) * 0.25 );
+    padding-inline-start: calc( var(--gs-b) * 0.75 );
+    position: relative;
+
+    &::before {
+      content: '';
+      display: block;
+      background-color: var(--c-accent-bg);
+      border-radius: 1rem;
+      height: 0.75rem;
+      width: 0.75rem;
+      position: absolute;
+      top: -1px;
+      left: -1px;
+      transform: translate(-50%, -50%);
+    }
+  }
+
+  &__siblings {
+
+    li {
+      margin-block-end: calc( var(--gs-b) * 0.25 );
+    }
+  }
+
+  &__content {
+    padding-block: var(--gs-b);
+
+    /*h2*/ #notes + ul li {
+      font-size: var(--fts-sm);
+    }
+  }
+
+  &__timeline {
+    padding-block-end: var(--v-rhythm);
+
+    dt {
+      border-block-start: 2px dotted var(--c-accent-bg);
+      margin-block-start: calc( var(--gs-b) * 0.5 );
+      padding-block-start: calc( var(--gs-b) * 0.5 );
+    }
+
+    .born,
+    .born + dd,
+    .died,
+    .died + dd {
+      border-block-start: 0;
+      border-inline-start: 2px solid var(--c-accent-bg);
+      padding-inline-start: calc( var(--gs-i) * 0.5 );
+    }
+
+    .born,
+    .died {
+      border-block-start: 0.5px solid var(--c-border);
+    }
+
+    .born + dd {
+      margin-block-end: calc( var(--gs-b) * -0.5);
+      padding-block-end: calc( var(--gs-b) * 0.5 );
+    }
+
+    .died + dd {
+      padding-block-end: calc( var(--gs-b) * 0.5 );
+      border-block-end: 0.5px solid var(--c-border);
+    }
+  }
+
+  &__lineage {}
+
+  &__footer {
+    border-block-start: 0.5px solid var(--c-border);
+    margin-block-start: var(--gs-b);
+    padding-block: var(--gs-b);
+
+    nav {
+      padding-block-start: var(--gs-b);
+
+      a span {
+        font-weight: var(--fw-sans-custom-light);
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+html {
+  // Sets the color of the overscroll area in some browsers
+  background-color: var(--c-accent-bg);
+
+  // Prevent font size inflation
+  -moz-text-size-adjust: none;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+
+  // Resets
+  font-size: 100%;
+
+  // Newer browsers want this on the html element
+  scroll-behavior: smooth;
+  scroll-padding-top: 3rem;
+}
+
+body {
+  // Slightly older want it on the body element
+  scroll-behavior: smooth;
+  scroll-padding-top: 3rem;
+
+  background-color: var(--c-base-bg);
+  color: var(--c-base-fg);
+  font-family: var(--ff-sans);
+  font-size: var(--fts-base);
+  font-optical-sizing: auto;
+  font-weight: var(--fw-sans-custom-light);
+  line-height: var(--lh-base);
+  min-height: 100vh;
+  text-rendering: optimizeSpeed;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  // Need this for our positioned ::after element on header and footer
+  position: relative;
+  z-index: 5;
+
+  // Zoom the page when the screen is very large
+  // 1920px
+  @media (min-width: 120rem) {
+    zoom: 1.125;
+  }
+  // 2496px
+  @media (min-width: 156rem) {
+    zoom: 1.25;
+  }
+}
+
+// When a visitor selects text to copy flip the color scheme
+// unless we have an accent color to use
+::selection {
+  background-color: var(--c-accent-bg);
+  color: var(--c-accent-fg);
+}
+

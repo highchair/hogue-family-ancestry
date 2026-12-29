@@ -1,0 +1,186 @@
+h1, .h1,
+h2, .h2,
+h3, .h3,
+h4, .h4,
+button,
+input,
+label {
+  line-height: var(--lh-tight);
+}
+
+h1, .h1,
+h2, .h2,
+h3, .h3,
+h4, .h4,
+h5, .h5,
+h6, .h6 {
+  font-family: var(--ff-serif);
+  font-weight: var(--fw-serif-custom-normal);
+  text-wrap: balance;
+  text-wrap: pretty;
+}
+
+h1, .h1 {
+  //color: var(--fc-header-accent);
+  font-size: var(--fts-h1);
+}
+
+h2, .h2 {
+  //color: var(--fc-header-accent);
+  font-size: var(--fts-h2);
+}
+
+h3, .h3 {
+  //color: var(--fc-header-accent);
+  font-size: var(--fts-h3);
+}
+
+h4, .h4 {
+  font-size: var(--fts-h4);
+}
+
+h5, .h5, blockquote p {
+  font-size: var(--fts-h5);
+}
+
+h6, .h6 {
+  font-size: var(--fts-base);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-loose);
+}
+
+small {
+  font-size: var(--fts-sm);
+}
+
+b, strong, th, dt {
+  font-weight: var(--fw-sans-custom-bold);
+  letter-spacing: var(--ls-tight);
+}
+
+[lang='fr'] {
+  font-family: var(--ff-serif);
+  font-style: var(--fs-serif-custom-italic);
+  letter-spacing: var(--ls-loose);
+}
+
+kbd,
+samp,
+var,
+code {
+  //border-radius: var(--brad-small);
+  display: inline-block;
+  //font-family: var(--ff-mono);
+  font-size: 87.5%;
+  //font-weight: var(--fw-normal);
+  letter-spacing: var(--ls-tight);
+  margin: 0 0.125em;
+  padding: 0.0625em 0.375em 0.03125em;
+}
+
+code {
+  //background-color: var(--fc-code-bg);
+  //border: 0.5px solid var(--fc-code-border);
+}
+
+pre {
+  //border: 0.5px solid var(--fc-code-border);
+  //border-radius: var(--brad-small);
+  white-space: pre-wrap;
+
+  code {
+    border: none;
+    display: block;
+    //padding: calc(var(--lh-base) * 0.5em) var(--space-s);
+  }
+}
+
+abbr,
+.abbr {
+  font-size: 78%;
+  //letter-spacing: var(--ls-base);
+  //font-weight: 450; // Slightly more than the 375 normal weight
+}
+
+kbd,
+samp,
+var {
+  //border: 0.5px solid var(--fc-border);
+
+  kbd,
+  samp, 
+  var {
+    border: none;
+    display: inline;
+    font-size: 100%;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+hr {
+  border-block-start: 0.5px solid var(--c-border);
+  height: 0;
+}
+
+blockquote {
+  border-block-start: 2px solid var(--c-border);
+  border-block-end: 0.5px solid var(--c-border);
+  padding: var(--space-l) var(--space-m);
+  text-wrap: balance;
+  text-wrap: pretty;
+
+  &.quote p:first-child {
+    position: relative;
+    quotes: '“' '”';
+
+    &::before {
+      content: open-quote;
+      color: var(--fc-accent);
+      font-size: 2.5em;
+      position: absolute;
+      top: -0.25em;
+      left: -0.375em;
+    }
+  }
+
+  &.quote {
+    border-block-end: none;
+    padding-block-end: 0;
+
+    figure:has(&) {
+      border-block-end: 0.5px solid var(--c-border);
+      padding-block-end: var(--space-l);
+    }
+  }
+}
+
+.v-rhythm {
+
+  > * + * {
+    margin-block-start: var(--v-rhythm);
+  }
+
+  // Things that need half the space
+  //> details + details,
+  //> .u__separator + * {
+  //  margin-block-start: calc(var(--lh-base) * 0.5em);
+  //}
+}
+
+ul:not([role]),
+ol:not([role]) {
+  margin-inline-start: 1em;
+
+  > li {
+    line-height: var(--lh-tight);
+  }
+
+  > li::marker {
+    color: var(--c-accent-bg);
+  }
+
+  > li + li {
+    margin-block-start: calc(var(--lh-base) * 0.25em);
+  }
+}

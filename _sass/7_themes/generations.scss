@@ -1,0 +1,77 @@
+.gen__num {
+  font-weight: var(--fw-sans-custom-bold);
+}
+
+// Parchment header for the pre-1800 generations.
+// The torn edge comes from the #torn-edge SVG filter in _layouts/person.html
+.person__header:is(.gen--1, .gen--2, .gen--3, .gen--4, .gen--5) {
+  --ink: #3b230f;
+
+  color: var(--ink);
+  font-family: var(--ff-serif);
+  padding-block: var(--gs-b);
+  padding-inline: calc(var(--gs-i) * 1.5);
+  position: relative;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    opacity: 0.8;
+    background-color: #ead7a9;
+    background-image:
+      // pale wash keeps ink contrast up over the stains
+      linear-gradient(rgba(247, 236, 205, 0.22), rgba(247, 236, 205, 0.22)),
+      // water stains
+      radial-gradient(ellipse 22% 38% at 84% 22%, rgba(150, 100, 40, 0.16) 0 62%, rgba(120, 74, 24, 0.24) 70%, transparent 74%),
+      radial-gradient(ellipse 30% 45% at 8% 92%, rgba(130, 82, 30, 0.22), transparent 70%),
+      // two soft fold creases
+      linear-gradient(90deg, transparent 49.2%, rgba(110, 70, 25, 0.13) 49.9%, rgba(255, 248, 225, 0.45) 50.2%, transparent 51%),
+      linear-gradient(180deg, transparent 55%, rgba(110, 70, 25, 0.1) 56%, rgba(255, 248, 225, 0.4) 56.5%, transparent 58%),
+      // speckles, grain, fibers, mottling
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='500'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.045' numOctaves='3' seed='21' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.42 0 0 0 0 0.22 0 0 0 0 0.05 5 0 0 0 -3.55'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url%28%23n%29'/%3E%3C/svg%3E"),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.36 0 0 0 0 0.23 0 0 0 0 0.09 1.1 0 0 0 -0.42'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url%28%23n%29'/%3E%3C/svg%3E"),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.015 0.22' numOctaves='3' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.3 0 0 0 0 0.12 0.55 0 0 0 -0.22'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url%28%23n%29'/%3E%3C/svg%3E"),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='700' height='700'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.007' numOctaves='5' seed='8' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.55 0 0 0 0 0.34 0 0 0 0 0.11 1.3 0 0 0 -0.52'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url%28%23n%29'/%3E%3C/svg%3E"),
+      radial-gradient(ellipse at 45% 40%, #f3e6c2, transparent 75%);
+    box-shadow:
+      inset 0 0 1.25em rgba(112, 68, 22, 0.55),
+      inset 0 0 6em rgba(140, 92, 36, 0.38);
+    filter: url(#torn-edge);
+  }
+
+  .person__title,
+  dt {
+    font-family: "Splash", cursive;
+    font-weight: 400;
+    letter-spacing: normal;
+    line-height: 1.4;
+  }
+
+  .person__title {
+    font-size: var(--fts-h1);
+  }
+
+  dt {
+    font-size: var(--fts-h4);
+  }
+
+  dd {
+    font-size: var(--fts-h5);
+  }
+
+  .person__dl,
+  .person__dl dt {
+    border-color: transparent;
+  }
+
+  .person__dl:last-child {
+    border-block-end: none;
+    margin-block-end: 0;
+  }
+
+  .gen__num {
+    font-weight: 400;
+  }
+}
