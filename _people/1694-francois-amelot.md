@@ -8,7 +8,7 @@ alt-spelling: []
 generation:
   major: 3
   display: '3.10'
-  sort: 3010
+  sort: 3100
 revised-date: 2013-06-27
 
 father: 'Jacques Amelot Sanpeur'

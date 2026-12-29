@@ -8,7 +8,7 @@ alt-spelling: []
 generation:
   major: 3
   display: 3.7
-  sort: 3007
+  sort: 3070
 revised-date: 2013-06-27
 
 father: 1648-pierre-hogue

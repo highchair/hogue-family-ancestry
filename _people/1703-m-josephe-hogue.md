@@ -8,7 +8,7 @@ alt-spelling: [ 'Marie Josephte Hogue' ]
 generation:
   major: 3
   display: '3.11'
-  sort: 3011
+  sort: 3110
 revised-date: 2013-06-27
 
 father: 1648-pierre-hogue

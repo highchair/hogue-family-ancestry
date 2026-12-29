@@ -8,7 +8,7 @@ alt-spelling: []
 generation:
   major: 2
   display:
-  sort: 2003
+  sort: 2012
 revised-date: 2013-05-11
 
 father: 'Michel Theodore dit Gilles'
