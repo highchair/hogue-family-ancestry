@@ -15,8 +15,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Khula:wght@400;700&display=swap" rel="stylesheet">
-{%- if page.generation.major == 1 or page.generation.major == 2 or page.generation.major == 3 or page.generation.major == 4 -%}
-<link href="https://fonts.googleapis.com/css2?family=Homemade+Apple&display=swap" rel="stylesheet">
+{%- if page.generation.major and page.generation.major <= 5 -%}
+<link href="https://fonts.googleapis.com/css2?family=Splash&display=swap" rel="stylesheet">
 {%- endif -%}
 <link rel="stylesheet" type="text/css" href="/assets/css/style.css">
 {% comment %}<link href="/feed.xml" type="application/rss+xml" rel="alternate" title="Latest 12 updated Properties (RSS/Atom)">

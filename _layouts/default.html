@@ -125,7 +125,7 @@
 
       </header>
       <main class="l__main">
-        <article id="content" class="v-rhythm" tabindex="-1">
+        <article id="content" class="{% if page.layout == 'person' %}person{% else %}v-rhythm{% endif %}" tabindex="-1">
 
         {{ content }}
 

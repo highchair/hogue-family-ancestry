@@ -65,13 +65,13 @@ layout: default
   {% assign mother_name = mother[0].name %}
 {%- endif -%}
 
-<header class="person__header{% if page.generation.major %} gen__{{ page.generation.major }}{% endif %}">
+<header class="person__header{% if page.generation.major %} gen--{{ page.generation.major }}{% endif %}">
   <h1 class="person__title" data-name="{{ person_name }}">{{ person_name }}</h1>
   {% if page.alt-names.size > 0 %}<p>Also known as: {% for alt in page.alt-names %}{% unless forloop.first %}, {% endunless %}{{ alt }}{% endfor %}</p>{% endif %}
   {% if page.alt-spelling.size > 0 %}<p>Alternate spelling(s): {% for spell in page.alt-spelling %}{% unless forloop.first %}, {% endunless %}{{ spell }}{% endfor %}</p>{% endif %}
 
   <dl class="person__dl person__metadata">
-  {%- if page.generation -%}
+  {%- if page.generation.display -%}
     <dt>Generation</dt>
     <dd>Hogue family generation number <span class="gen__num">{{ page.generation.display }}</span></dd>
   {%- endif -%}
@@ -136,26 +136,28 @@ layout: default
     {%- assign found_partner = site.people | where: 'slug', partner.spouse -%}
     {%- assign union = site.data.children | where: 'partnership', partner.union -%}
     {%- if forloop.first -%}
-<h3 class="person__header">Partners{% if union[0].children .size > 0 %} and Children{% endif %}</h3>
+<h3 class="person__header">Partner{% if page.partners.size > 1 %}s{% endif %}{% if union[0].children .size > 0 %} and Children{% endif %}</h3>
 <dl class="person__rels person__partners">
     {%- endif -%}{% comment %} End forloop.first {% endcomment %}
-    <dt>Partner</dt>
-    <dd>
-      <h4 class="person__header">{% include snippets/person-link.html string=partner.spouse %}</h4>
+  <dt>Partner</dt>
+  <dd>
+    <h4 class="person__header">{% include snippets/person-link.html string=partner.spouse %}</h4>
+    <dl class="person__dl person__partner__metadata">
       {%- if partner.spouse-parents or partner.spouse-born or union[0].union-date or partner.spouse-death -%}
-      <dl class="person__dl person__partner__metadata">
         {%- if partner.spouse-parents -%}<dt>Parents</dt><dd>{{ partner.spouse-parents }}</dd>{%- endif -%}
         {%- if partner.spouse-born -%}<dt>Born</dt><dd>{{ partner.spouse-born | date: "%e %B %Y" }}{% if partner.spouse-born-location %}, {{ partner.spouse-born-location }}{% endif %}</dd>{%- endif -%}
         {%- if union[0].union-date -%}
-          <dt>Marriage</dt><dd>{{ union[0].union-date | date: "%e %B %Y" }}{% if union[0].union-location %}, {{ union[0].union-location }}{% endif %}</dd>
+      <dt>Marriage</dt>
+      <dd>{{ union[0].union-date | date: "%e %B %Y" }}{% if union[0].union-location %}, {{ union[0].union-location }}{% endif %}</dd>
         {%- else -%}
           {%- if partner.union-date -%}
-            <dt>Marriage</dt><dd>{{ partner.union-date | date: "%e %B %Y" }}{% if partner.union-location %}, {{ partner.union-location }}{% endif %}</dd>
+      <dt>Marriage</dt>
+      <dd>{{ partner.union-date | date: "%e %B %Y" }}{% if partner.union-location %}, {{ partner.union-location }}{% endif %}</dd>
           {%- endif -%}
         {%- endif -%}{% comment %} End union[0].union-date {% endcomment %}
         {%- if partner.spouse-death -%}
-          <dt>{% if partner.spouse-death %}Died{% endif %}{% if partner.spouse-death and partner.spouse-buried %} / {% endif %}{% if partner.spouse-buried %}Buried{% endif %}</dt>
-          <dd>{{ partner.spouse-death | date: "%e %B %Y" }}{% if partner.spouse-buried %}, {{ partner.spouse-buried }}{% endif %}</dd>
+      <dt>{% if partner.spouse-death %}Died{% endif %}{% if partner.spouse-death and partner.spouse-buried %} / {% endif %}{% if partner.spouse-buried %}Buried{% endif %}</dt>
+      <dd>{{ partner.spouse-death | date: "%e %B %Y" }}{% if partner.spouse-buried %}, {{ partner.spouse-buried }}{% endif %}</dd>
         {%- endif -%}{% comment %} End partner.spouse-death {% endcomment %}
       {%- endif -%}{% comment %} End partner.spouse-parents or partner.spouse-born or union[0].union-date or partner.spouse-death {% endcomment %}
       {%- comment -%}
@@ -164,15 +166,19 @@ layout: default
       {%- if union[0] -%}
         {%- for child in union[0].children -%}
           {%- if forloop.first -%}
-            <dt>Children</dt>
-            <ol>
+      <dt>Children</dt>
+      <dd>
+        <ol>
           {%- endif -%}
-              <li>{% include snippets/person-link.html string=child.child %}</li>
+          <li>{% include snippets/person-link.html string=child.child %}</li>
+          {%- if forloop.last -%}
+        </ol>
+      </dd>
+          {%- endif -%}
         {%- endfor -%}
-            </ol>
-      {%- endif -%}
-      </dl>
-    </dd>
+      {%- endif -%}{% comment %} End if union[0] {% endcomment %}
+    </dl>
+  </dd>
   {%- endfor -%}{% comment %} End partner in page.partners {% endcomment %}
 {%- endif -%}
 </dl>
@@ -211,13 +217,14 @@ layout: default
 
 {%- endif -%}
 <section class="person__content v-rhythm">
-{{ page.content }}
+
+  {{ page.content }}
+
 </section>
 
-<hr />
-
 {%- if page.timeline.size > 0 -%}
-  <h2 class="person__header">Timeline</h2>
+<section class="person__timeline v-rhythm">
+  <h2 id="timeline" class="person__header">Timeline</h2>
   <dl class="person__metadata">
   {%- for item in page.timeline -%}
     <dt class="{{ item.event }}">{{ item.date | date: "%e %B %Y" }}</dt>
@@ -226,11 +233,12 @@ layout: default
     </dd>
   {%- endfor -%}
   </dl>
-
-  <hr />
+</section>
 {%- endif -%}
+
 {%- if page.father and page.mother -%}
-  <h2 class="person__header">Lineage</h2>
+<section class="person__lineage v-rhythm">
+  <h2 id="lineage" class="person__header">Lineage</h2>
   <ol class="person__lineage" reversed>
   {% comment %} This currently loops 18 generations deep {% endcomment %}
   {%- for counter in (0..17) -%}
@@ -254,26 +262,41 @@ layout: default
     {%- endif -%}
   {%- endfor -%}
   </ol>
-
-  <hr />
+</section>
 {%- endif -%}
 
+<footer class="person__footer">
 {% if page.revised-date %}
   <p><i><b>Last revised/updated</b> {{ page.revised-date | date: "%e %B %Y" }}</i></p>
 {% endif %}
+  <nav aria-label="Previous or Next Person">
+    <p>
+      {% if page.previous %}<a href="{{ page.previous.url }}"><span>Previous:</span> {{ page.previous.name }}</a>{% endif %}
+      {% if page.next %}<a href="{{ page.next.url }}"><span>Next:</span> {{ page.next.name }}</a>{% endif %}
+    </p>
+    <p><small><i>Previous and Next are ordered by birth year, not generation number.</i></small></p>
+  </nav>
+</footer>
 
-<nav aria-label="Previous or Next Person">
-  <p>
-    {% if page.previous %}<a href="{{ page.previous.url }}">Previous: {{ page.previous.name }}</a><br />{% endif %}
-    {% if page.next %}<a href="{{ page.next.url }}">Next: {{ page.next.name }}</a>{% endif %}
-  </p>
-  <p><small><i>Previous and Next are ordered by birth year, not generation number.</i></small></p>
-</nav>
-{%- if page.generation.major == 1 or page.generation.major == 2 or page.generation.major == 3 or page.generation.major == 4 -%}
-<svg>
-  <filter id="wavy2">
-    <feTurbulence x="0" y="0" baseFrequency="0.02" numOctaves="5" seed="1" />
-    <feDisplacementMap in="SourceGraphic" scale="15" />
+{%- if page.generation.major and page.generation.major <= 6 -%}
+{%- comment -%} Seeded by birth year, so each person's sheet tears differently {%- endcomment -%}
+{%- assign tear_seed = page.slug | slice: 0, 4 | plus: 0 -%}
+<svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false">
+  <filter id="torn-edge" x="-10%" y="-15%" width="120%" height="130%" color-interpolation-filters="sRGB">
+    <!-- large, irregular bites -->
+    <feTurbulence type="fractalNoise" baseFrequency="0.011" numOctaves="3" seed="{{ tear_seed }}" result="big" />
+    <feDisplacementMap in="SourceGraphic" in2="big" scale="28" xChannelSelector="R" yChannelSelector="G" result="rough" />
+    <!-- fine ragged fibres -->
+    <feTurbulence type="fractalNoise" baseFrequency="0.08" numOctaves="4" seed="{{ tear_seed | plus: 7 }}" result="small" />
+    <feDisplacementMap in="rough" in2="small" scale="11" xChannelSelector="R" yChannelSelector="G" result="torn" />
+    <!-- darkened rim that follows the tear -->
+    <feMorphology in="torn" operator="erode" radius="2.5" result="core" />
+    <feComposite in="torn" in2="core" operator="out" result="edge" />
+    <feGaussianBlur in="edge" stdDeviation="1.2" result="softEdge" />
+    <feFlood flood-color="#6e451c" flood-opacity="0.65" />
+    <feComposite in2="softEdge" operator="in" />
+    <feComposite in2="torn" operator="atop" result="sheet" />
+    <feDropShadow in="sheet" dx="2" dy="4" stdDeviation="5" flood-color="#3b230f" flood-opacity="0.28" />
   </filter>
 </svg>
 {%- endif -%}
