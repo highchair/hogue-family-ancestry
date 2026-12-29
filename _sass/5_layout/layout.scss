@@ -12,3 +12,8 @@
     padding-block: var(--gs-b) var(--gs-i);
   }
 }
+
+#content {
+  margin-inline: auto;
+  max-width: 40em;
+}

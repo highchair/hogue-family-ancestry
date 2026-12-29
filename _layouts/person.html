@@ -65,7 +65,7 @@ layout: default
   {% assign mother_name = mother[0].name %}
 {%- endif -%}
 
-<header class="person__header{% if page.generation.major %} gen--{{ page.generation.major }}{% endif %}">
+<header class="person__header{% if page.generation.major %} gen--{{ page.generation.major }}{% endif %} tear--{{ page.slug | slice: 0, 4 | plus: 0 | modulo: 4 }}">
   <h1 class="person__title" data-name="{{ person_name }}">{{ person_name }}</h1>
   {% if page.alt-names.size > 0 %}<p>Also known as: {% for alt in page.alt-names %}{% unless forloop.first %}, {% endunless %}{{ alt }}{% endfor %}</p>{% endif %}
   {% if page.alt-spelling.size > 0 %}<p>Alternate spelling(s): {% for spell in page.alt-spelling %}{% unless forloop.first %}, {% endunless %}{{ spell }}{% endfor %}</p>{% endif %}
@@ -277,26 +277,3 @@ layout: default
     <p><small><i>Previous and Next are ordered by birth year, not generation number.</i></small></p>
   </nav>
 </footer>
-
-{%- if page.generation.major and page.generation.major <= 6 -%}
-{%- comment -%} Seeded by birth year, so each person's sheet tears differently {%- endcomment -%}
-{%- assign tear_seed = page.slug | slice: 0, 4 | plus: 0 -%}
-<svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false">
-  <filter id="torn-edge" x="-10%" y="-15%" width="120%" height="130%" color-interpolation-filters="sRGB">
-    <!-- large, irregular bites -->
-    <feTurbulence type="fractalNoise" baseFrequency="0.011" numOctaves="3" seed="{{ tear_seed }}" result="big" />
-    <feDisplacementMap in="SourceGraphic" in2="big" scale="28" xChannelSelector="R" yChannelSelector="G" result="rough" />
-    <!-- fine ragged fibres -->
-    <feTurbulence type="fractalNoise" baseFrequency="0.08" numOctaves="4" seed="{{ tear_seed | plus: 7 }}" result="small" />
-    <feDisplacementMap in="rough" in2="small" scale="11" xChannelSelector="R" yChannelSelector="G" result="torn" />
-    <!-- darkened rim that follows the tear -->
-    <feMorphology in="torn" operator="erode" radius="2.5" result="core" />
-    <feComposite in="torn" in2="core" operator="out" result="edge" />
-    <feGaussianBlur in="edge" stdDeviation="1.2" result="softEdge" />
-    <feFlood flood-color="#6e451c" flood-opacity="0.65" />
-    <feComposite in2="softEdge" operator="in" />
-    <feComposite in2="torn" operator="atop" result="sheet" />
-    <feDropShadow in="sheet" dx="2" dy="4" stdDeviation="5" flood-color="#3b230f" flood-opacity="0.28" />
-  </filter>
-</svg>
-{%- endif -%}
