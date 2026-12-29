@@ -5,12 +5,10 @@ name: 'Michel Hogue'
 full-name:
 alt-names: []
 alt-spelling: []
-major_generation: 7
-generation: 7.7
 generation:
   major: 7
-  display: '7.7'
-  sort: 7007
+  display: '7.8'
+  sort: 7080
 revised-date: 2013-12-23
 
 born:
@@ -43,7 +41,9 @@ partners:
 
 ## About
 
-Michel was born around 1815, and we are not entirely sure if this is correct. If it is, he was married by age 20 to a 26-year-old Marguerite. They have four children for whom we found records, but none of their birth dates are known.
+[7.8] Michel was born around 1815, and we are not entirely sure if this is correct. If it is, he was married by age 20 to a 26-year-old Marguerite. They have four children for whom we found records, but none of their birth dates are known.
+
+He is possibly the seventh son and ninth child of [6.1] Jean Marie Hogue and Marie Anne Casavant, depending on how the birth order actually sorted out.
 
 
 ## Notes
