@@ -37,6 +37,12 @@ age-at-death: '22y 1m'
 
 ---
 
+## About
+
+Pierre is the second son of Pierre Hogue dit St. Malo and first wive M. Madeline Nachita. She dies about a year and a half after childbirth at 22 years old. And he dies by drowning when he was also 22 years old.
+
+He lives long enough to see his father remarry. He is likely raised by Jeanne Theodore and sees seven of his step-siblings born.
+
 ## Notes
 
 + **Birth date** — Ancestry.com lists Pierre’s birth date as 28 February, 1673 (source unknown).

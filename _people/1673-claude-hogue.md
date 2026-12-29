@@ -37,6 +37,10 @@ age-at-death: 'about 7y'
 
 ---
 
+## About
+
+Claude is the first born son of Pierre Hogue dit St. Malo with first wive, M. Madeline Nachita. Claude only lives to be seven years old. He sees the death of his mother and his father remarries someone 13 years old while he is only three. When he is five he sees the birth of his first step-sister, and may have lived long enough to see the birth of his first step-brother.
+
 ## Notes
 
 + **Birth date** — Ancestry.com lists Claude’s birth date as 12 October, 1673 (source unknown).

@@ -35,7 +35,7 @@ partners:
     union: '1648-pierre-hogue 1663-jeanne-theodore'
 
 timeline:
-  - event: birth
+  - event: born
     date: 'about 1648'
     note: '[2.1] Pierre is born in Picardie, France'
   - event: birth
@@ -86,7 +86,7 @@ timeline:
   - event: marriage
     date: 'about 1722'
     note: 'Documents show [2.1] Pierre Hogue and Jeanne Theodore attend the marriage of Marie-Joseph(t)e Hogue and Pierre Cadieux'
-  - event: death
+  - event: died
     date: 1725-12-25
     note: '[2.1] Pierre Hogue dies in Riviere-des-Prairies, a territory within New France, at age 77.'
 

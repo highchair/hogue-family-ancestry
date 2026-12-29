@@ -6,9 +6,9 @@ full-name:
 alt-names: []
 alt-spelling: []
 generation:
-  major:
+  major: 2
   display:
-  sort:
+  sort: 2003
 revised-date: 2013-05-11
 
 father: 'Michel Theodore dit Gilles'
