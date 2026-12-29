@@ -5,12 +5,10 @@ name: 'Joseph Hogue'
 full-name:
 alt-names: []
 alt-spelling: []
-major_generation: 5
-generation: 5.X
 generation:
   major: 5
   display: '5.X'
-  sort: 5012
+  sort: 5120
 revised-date: 2013-12-23
 
 born:
@@ -45,9 +43,7 @@ mother: 'Marie Joseph(t)e Desranlot'
 
 It is unknown if this person is offspring to [4.3] Jean Baptiste Hogue. If the burial document applies to this person, Joseph dies at 15 years of age. The year of birth is calculated from the burial document. No other information was found for this person at the time of this writing.
 
-Marie Joseph(t)e Desranlot is also the name of the spouse of [4.3] [Jean Baptiste Hogue]({% link _people/1709-jean-b-hogue.md %}) born in 1709. It is likely they are related, as names we frequently passed down from father to son and mother to daughter.
-
-
 ## Notes
 
 + **Burial document** — “PRDH” document number 377948.
++ **Copied from [4.3] 1709 Jean Baptiste Hogue** — It is unclear if [5.X] Joseph Hogue is born to Marie Josephe Desranlot in 1758. His year of birth is based solely on a “PRDH” burial file, which shows him to be 15 years of age at the time of his death in 1773, but this file does not indicate parents or siblings. His listing here is purely a guess on the part of (Generation 11.32) Marcel. A “PRDH” search for children of J. Baptiste and M. Josephe Desranlot resulted in “No Record Found.” It is also possible that he may be part of a separate line of Hogues and not part of this “tree.”

@@ -10,7 +10,7 @@ minor_generation:
 generation:
   major: # Single digit, i.e. 3
   display: '' # Decimal, i.e. 3.15
-  sort: # Thousands, i.e. 3015
+  sort: # Thousands, i.e. 3150, where the first digit is the major generation; Second two digits are the number within that generation, anything under 10 has a leading zero, and the last digit is reserved when there are sub-generation numbers; i.e. 3151 which correlates to 3.15.1
 revised-date: # Last time this information was updated
 
 # If only the baptism date exists, we use that for an approximate birth date

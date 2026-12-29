@@ -8,7 +8,7 @@ alt-spelling: []
 generation:
   major: 4
   display: 4.1
-  sort: 4001
+  sort: 4010
 revised-date: 2013-12-23
 
 father: 1680-jean-b-hogue

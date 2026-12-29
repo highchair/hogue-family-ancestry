@@ -7,8 +7,8 @@ alt-names: []
 alt-spelling: []
 generation:
   major: 5
-  display: 5.2
-  sort: 5002
+  display: 5.3
+  sort: 5030
 revised-date: 2013-12-23
 
 born:

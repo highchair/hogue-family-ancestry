@@ -8,7 +8,7 @@ alt-spelling: []
 generation:
   major: 4
   display: 4.6
-  sort: 4006
+  sort: 4060
 revised-date: 2013-12-23
 
 born:
