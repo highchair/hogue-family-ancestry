@@ -7,8 +7,8 @@ alt-names: [] # Maiden names
 alt-spelling: [] # Variations in spelling
 generation:
   major: 11
-  display: '11.32'
-  sort: 11032
+  display: '11.33'
+  sort: 11033
 revised-date: 2016-12-21
 
 born:

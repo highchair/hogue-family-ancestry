@@ -7,8 +7,8 @@ alt-names: []
 alt-spelling: []
 generation:
   major: 7
-  display: '7.6'
-  sort: 7060
+  display: '7.7'
+  sort: 7070
 revised-date: 2016-09-01
 
 born:
@@ -52,7 +52,7 @@ partners:
 
 ## About
 
-[7.6] Antoine Hogue is the fifth son and seventh child of [6.1] Jean Marie Hogue and Marie Anne Casavant. He marries twice and has children (that we know of) with his first wife. He lives a long 73 years in the 1800s.
+[7.7] Antoine Hogue is the fifth son and seventh child of [6.1] Jean Marie Hogue and Marie Anne Casavant. He marries twice and has children (that we know of) with his first wife. He lives a long 73 years in the 1800s.
 
 ## Notes
 
