@@ -8,7 +8,7 @@ alt-spelling: []
 generation:
   major: 6
   display: 6.6
-  sort: 6006
+  sort: 6060
 revised-date: 2014-07-01
 
 born:

@@ -8,7 +8,7 @@ alt-spelling: [ 'M. Magdelaine Hogue' ]
 generation:
   major: 6
   display: 6.19
-  sort: 6019
+  sort: 6190
 revised-date: 2014-07-01
 
 born:
