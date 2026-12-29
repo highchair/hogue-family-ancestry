@@ -57,4 +57,17 @@ Gabriel’s occupation at the time of his first wedding is noted as “<span lan
 
 We do not know the birth date of Gabriel’s second wife, Marie Pelletier, but she bears three children that we know of. If there are other children, they are unknown at the time of this writing.
 
-This is the first generation to use the names Hyacinth and Sara.
+This is the first generation to use the names Hyacinth (for a boy) and Sara.
+
+{% comment %}
+Children have been renumbered from the original Marcel Hogue-prepared sheets:
+
+Name            B./Bap  Orig #  New #
+1. Francois     1818    7.22    7.25
+2. Hyacinth     ?       7.23    7.26
+
+3. Francois     ?       7.24    7.27
+4. Gabriel      ?       7.25    7.28
+5. Sara         ?       7.26    7.29
+
+{% endcomment %}

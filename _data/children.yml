@@ -310,16 +310,16 @@
   union-date: 1793-06-24
   union-location: 'St. Charles-sur-Richelieu, Quebec, Canada'
   children:
-    - child: 'Jean Marie Hogue (? – ?); married M. Louise Thouin in 1812'
-    - child: 'Andre Hogue (1796 – ?)'
-    - child: 'Pierre Hogue (1798 – ?)'
-    - child: 'François Xavier Hogue (17 June 1800 – 3/4 September 1800, 2m); born in St. Hyacinth'
-    - child: 'Joseph Hogue (1819 – March 1821, 2y); born in St. Pierre, Sorel'
-    - child: 'Catherine Hogue; married 1820 to Charles Gagnon'
-    - child: 'Antoine Hogue; married 1827 to Elizabeth Smith'
-    - child: 'Marguerite Hogue; married 1828 to Ambroise Dumas'
+    - child: unk-jean-marie-hogue
+    - child: 1796-andre-hogue
+    - child: 1798-pierre-hogue
+    - child: 1800-francois-x-hogue
+    - child: 1801-marguerite-hogue
+    - child: 1802-m-catherine-hogue
+    - child: 1804-antoine-hogue
+    - child: unk-jean-baptiste-hogue
     - child: 1815-michel-hogue
-    - child: 'Jean Baptiste Hogue; married 1836 to Julie Langlais'
+    - child: 1819-joseph-hogue
 
 - partnership: '1769-m-francoise-hogue Noel Edmond Lamarguerite'
   union-date: 1793-09-23
@@ -332,17 +332,17 @@
   union-date: 1795-09-22
   union-location: 'St. Marc-sur-Richelieu, Vercheres Cty., Quebec, Canada'
   children:
-    - child: '7.9 Marie Elisabeth Hogue (February 1796 – August 1796)'
-    - child: '7.10 Marie Hogue (April 1796 – August 1796)'
-    - child: '7.11 Marie Angelique Hogue (1799 – ?)'
-    - child: '7.12 Marie Noville Hogue (1801 – ?)'
-    - child: '7.13 François Hogue (1802 – ?)'
-    - child: '7.14 Julie Hogue (? – ?); married in 1820 to Pierre Blanchand'
-    - child: '7.15 Marie Hogue (? – ?); married in 1823 to Joseph Bourque'
-    - child: '7.16 Antoine Hogue (? – ?); married in 1830 to Archange Campagne'
-    - child: '7.17 Sophie Hogue (? – ?); married in 1832 to Pierre Heve'
+    - child: 1796-m-elisabeth-hogue
+    - child: 1796-marie-hogue
+    - child: 1799-m-angelique-hogue
+    - child: 1801-m-noville-hogue
+    - child: 1802-francois-hogue
+    - child: unk-julie-hogue
+    - child: unk-marie-hogue
+    - child: 1807-antoine-hogue
+    - child: unk-sophie-hogue
 
-- partnership: '1772-m-amable-hogue Marie Reine Charby (Chearby)'
+- partnership: '1772-m-amable-hogue Philippe Degray (Degre)'
   union-date: 1795-02-16
   union-location: 'St. Charles-sur-Richelieu, Quebec, Canada'
   children:
@@ -359,19 +359,42 @@
   union-date: 1801-02-16
   union-location: 'Notre Dame du Rosaire, St. Hyacinth City, Quebec, Canada'
   children:
-    - child: 'Marie Hogue (? – ?); married 1819 to Antoine Dion'
-    - child: 'Marguerite Hogue (? – ?); married 1822 to Alexandre Leblanc'
-    - child: 'Louise Hogue (? – ?); married 1825 to Francois Xavier Driault'
-    - child: 'Jean Baptiste Hogue (? – ?); married 1834 to Sophie Lafage'
+    - child: 1801-m-brigitte-hogue
+    - child: unk-marguerite-hogue-m1822-07
+    - child: unk-louise-hogue
+    - child: 1806-jean-baptiste-hogue
 
 - partnership: '1782-francois-hogue Marie Anne Cusson'
   union-date: 1804-01-09
   union-location: 'Notre Dame du Rosaire, St. Hyacinth City, Quebec, Canada'
   children:
-    - child: 'Marguerite Hogue (? – ?); married 1822 to Joseph St. Amand'
-    - child: 'François Hogue (? – ?); married 1834 to Marie Plante'
+    - child: unk-marguerite-hogue-m1822-06
+    - child: unk-francois-hogue-m1833
 
-- partnership: 'unknown-m-louise-hogue Pierre Giard'
+- partnership: 'unk-jean-marie-hogue Marie Louise Thouin'
+  union-date: 1812-10-19
+  union-location: 'Notre Dame de St. Hyacinth, Quebec, Canada'
+  children:
+    - child: '8.1 M. Louise Hogue; married 1832 to Isaac Langlois'
+    - child: '8.1.2 Rosalie Hogue; married 1840 to Antoine Larocque'
+    - child: '8.1.4 M. Ursule Hogue (born and baptized 7 June 1821)'
+    - child: '8.2 Joseph (Jean Marie) Hogue; (b. circa 1825) married 1849 to Josette Maurice'
+    - child: '8.2.2 Francois Hogue (born and baptized 8 August 1830)'
+    - child: '8.3 Elisabeth Hogue; married 1852 to Germain Blanchet'
+    - child: '8.4 Gillaume Hogue; married 1853 to Florence Blanchet'
+
+- partnership: 'unk-jean-marie-hogue Marie Larocque'
+  union-date: 1840-08-31
+  union-location: 'Notre Dame de St. Hyacinth, Quebec, Canada'
+  children:
+    - child: '8.5x Antoine Hogue (15 September 1842 – 11 August 1843; 11m)'
+    - child: '8.5xx Elmire Hogue (15 September 1842 – 10 January 1843; 4m)'
+    - child: '8.5 Caroline Hogue (born 5 April 1844); married 1866 to Moyse Desgres'
+    - child: '8.5.2 Philomene Hogue (born 25 May 1845)'
+    - child: '8.5.4 Aurelie Hogue (about 1847 – 6 April 1848)'
+    - child: '8.6 Louis Hogue (born 1849); married 1871 to Louise Lecuyer'
+
+- partnership: 'unk-m-louise-hogue Pierre Giard'
   union-date: 1796-11-21
   union-location: 'St. Charles-sur-Richelieu, Quebec, Canada'
   children:
@@ -390,25 +413,119 @@
   union-date: 1818-01-12
   union-location: 'Repentigny, Quebec, Canada'
   children:
-    - child: 'Francois Xavier Hogue (? – ?); married 1842 to Celeste Belanger'
-    - child: 'Hyacinth Hogue (? – ?); married 1848 to Hermine Rheaume'
+    - child: 1818-francois-x-hogue
+    - child: unk-hyacinth-hogue
+
+- partnership: '1798-pierre-hogue Marie (Ann) Angelique Lacasse Bocage'
+  union-date: 1824-01-27
+  union-location: 'Notre Dame de St. Hyacinth, Quebec, Canada'
+  children:
+    - child: '8.7 Marie Hogue (born 1828); married 1848 to Laurent Lagace'
+    - child: '8.7.2 Jean Hogue (about 1829 – 26 February 1849; 20y)'
+    - child: '8.8 Pierre Hogue; married 1849 to Hedwige Letendre'
+    - child: '8.9 Edouard Hogue (born 1831); married 1854 to Constance Marcotte'
+    - child: '8.10 Marcelline Hogue (born 1833); married 1858 to Cuthbert Gouin'
+    - child: '8.10.2 Lucie Hogue (June 1835 – January 1840; 4.5y)'
+
+- partnership: '1804-antoine-hogue Elizabeth Smith'
+  union-date: 1827-10-23
+  union-location: 'St. Pierre de Sorel, Richelieu County, Quebec, Canada'
+  children:
+    - child: '8.11 Elizabeth Hogue (born January 1829)'
+    - child: '8.12 Antoine Hogue (born November 1830)'
+    - child: '8.13 Sophie Hogue (born January 1833); married 1857 to John Elligett'
+
+- partnership: '1801-marguerite-hogue Ambroise (Antoine) Dumas'
+  union-date: 1828-10-28
+  union-location: 'St. Pierre de Sorel, Richelieu County, Quebec, Canada'
+  children:
+    - child: 'Marguerite Dumas (born/bap. about 1828)'
 
 - partnership: '1786-gabriel-hogue Marie Pelletier (Peltier)'
   union-date: 1829-02-16
   union-location: 'St. Roch de L’Archigan, Assumption City, Quebec, Canada'
   children:
-    - child: 'Francois Hogue (? – ?); married 1855 to M. Brien Desrochers'
-    - child: 'Gabriel Hogue (? – ?); married 1855 to M. Louise Masson'
-    - child: 'Sara Hogue (? – ?); married 1870 to Joseph Robert'
+    - child: unk-francois-hogue-m1855
+    - child: unk-gabriel-hogue
+    - child: unk-sara-hogue
+
+- partnership: '1807-antoine-hogue Archange Campagne'
+  union-date: 1830-10-05
+  union-location: 'La Presentation, St. Hyacinth County, Quebec, Canada'
+  children:
+    - child: 'Elisabeth Hogue (born about 1835); married 1861 to Raphael Salmon'
+
+- partnership: 'unk-francois-hogue-m1833 Marie Plante'
+  union-date: 'about 1833'
+  union-location: 'N.D. du Rosaire, St. Hyacinth County, Quebec, Canada'
+  children:
+    - child: 'Francois Hogue; married 1852 to Hermine Gagnon'
+    - child: 'Flavien Hogue; married 1855 to Adele Vetu-Belaire'
+    - child: 'Apolline Hogue; married 1856 to Augustin Codere'
+
+- partnership: '1806-jean-baptiste-hogue Sophie Lafage (Lafarge, Lapage)'
+  union-date: 1834-06-24
+  union-location: 'Notre Dame, St. Hyacinth County, Quebec, Canada'
+  children:
+    - child: 'Orsinia Hogue; married 1859 to Pierre Larcheveque'
 
 - partnership: '1815-michel-hogue Marguerite Latour Ballard'
   union-date: 1835-11-09
   union-location: 'St. Pierre de Sorel, Quebec, Canada'
   children:
-    - child: 'Edouard Hogue; married 1860 to Marie Trudel'
-    - child: 'Jean Baptiste Hogue; married 1863 to Julie Simmaura'
-    - child: 'Michel Hogue; married 1863 to M. Louise Boucher'
+    - child: '8.14 Edouard Hogue; married 1860 to Marie Trudel'
+    - child: '8.15 Jean Baptiste Hogue; married 1863 to Julie Simmaura'
+    - child: '8.16 Michel Hogue; married 1863 to M. Louise Boucher'
     - child: 1846-francois-hogue
+
+- partnership: 'unk-jean-baptiste-hogue Julie Langlais'
+  union-date: 1836-08-16
+  union-location: 'St. Pierre de Sorel, Richelieu County, Quebec, Canada'
+  children:
+    - child: '8.18 Julie Hogue (November 1837 – December 1839)'
+    - child: '8.19 Jean Baptist Hogue (born September 1839)'
+    - child: '8.20 Guillaume Hogue (July 1841 – April 1848)'
+    - child: '8.21 Joseph Hogue (born December 1843)'
+    - child: '8.22 Marie Elmire Hogue (born October 1845)'
+    - child: '8.23 Laurent Hogue (born September 1847)'
+
+- partnership: '1806-jean-baptiste-hogue Felicite Beaudet (Beaudette)'
+  union-date: 1842-11-20
+  union-location: 'Notre Dame, St. Hyacinth County, Quebec, Canada'
+  children:
+    - child: 'Nelson Hogue (born about 1843)'
+    - child: 'Josephine Hogue (born about 1845)'
+    - child: 'Camille Hogue (born about 1847)'
+
+- partnership: '1818-francois-x-hogue Celeste Belanger'
+  union-date: 1842-10-10
+  union-location: 'St. Lin des Laurentides, Quebec, Canada'
+  children:
+    - child: 'Medard Hogue; married 1870 to Celine Morin'
+    - child: 'Joseph Hogue; married 1873 to Alice Foisy'
+    - child: 'Emma Hogue; married 1874 to Louis Latour'
+    - child: 'Angelina Hogue; married 1877 to Roch De Vertefeuille'
+    - child: 'Alfred Hogue; married 1880 to Emma Lachapelle'
+    - child: 'Malvina Hogue; married 1881 to David Latour'
+
+- partnership: 'unk-hyacinth-hogue Hermine Rheaume'
+  union-date: 1848-08-29
+  union-location: 'Levis, Levis County, Quebec, Canada'
+  children:
+    - child: 'Adeline Hogue; married 1877 to Louis Drapeau'
+    - child: 'Laeda Hogue; married 1881 to Eusebe Lafrance'
+    - child: 'Joseph Hogue; married 1882 to Camille Lepage'
+
+- partnership: 'unk-francois-hogue-m1855 Marie Brien Desrochers'
+  union-date: 1855-01-16
+  union-location: 'St. Lin des Laurentides, L’Assomption County, Quebec, Canada'
+  children:
+    - child: 'Damase Hogue; married 1875 to Dorotheo Gravel'
+    - child: 'Olivier Hogue; married 1882 to Odile Chaput'
+    - child: 'Francois Xavier Hogue; married 1883 to Felicia Gingras'
+    - child: '(Georgette?) Hogue; married 1889 to Florent Mouille'
+    - child: 'Louis Hogue; married 1891 to Mathilda Laplante'
+    - child: 'Elmire Hogue; married 1892 to Arthur Legendre'
 
 - partnership: '1846-francois-hogue Marie Helenburgh'
   union-date: 1859-05-09
@@ -432,6 +549,12 @@
     - child: 'Joseph Narcisse Hogue (see Notes)'
     - child: 'Maria Hogue (? – ?)'
     - child: 'Joseph Arcand Hogue (1893 – 1962, 69y)'
+
+- partnership: 'unk-gabriel-hogue Rose-de-Lima Martinbeau (Martimbault)'
+  union-date: 1871-05-03
+  union-location: 'Notre Dame, Montreal, Quebec, Canada'
+  children:
+    - child: 'Arthur Hogue; married 1902 to Eva Latour'
 
 - partnership: '1880-albert-j-n-hogue Juvenile Champagne'
   union-date: 1900-11-27

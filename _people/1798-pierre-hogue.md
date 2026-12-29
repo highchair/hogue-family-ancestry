@@ -52,4 +52,4 @@ partners:
 
 ## About
 
-[7.3] Pierre Hogue is the third son and third child of [6.1] Jean Marie Hogue and Marie Anne Casavant. He married twice, but children from the first marriage are unknown at the time of this writing. Six children are known from the second marriage, four of whom went on to marry, one whi lived to be twenty, and the youngest sibling who lived to be about five.
+[7.3] Pierre Hogue is the third son and third child of [6.1] Jean Marie Hogue and Marie Anne Casavant. He married twice, but children from the first marriage are unknown at the time of this writing. Six children are known from the second marriage, four of whom went on to marry, one who lived to be twenty, and the youngest sibling who lived to be about five.

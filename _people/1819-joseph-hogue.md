@@ -7,8 +7,8 @@ alt-names: []
 alt-spelling: []
 generation:
   major: 7
-  display: '7.8x'
-  sort: 7081
+  display: '7.10'
+  sort: 7100
 revised-date: 2017-08-01
 
 born:
@@ -35,7 +35,7 @@ partners: []
 
 ## About
 
-[7.8x] Joseph Hogue is the eighth son and tenth child of [6.1] Jean Marie Hogue and Marie Anne Casavant. He died as a young child at age two.
+[7.10] Joseph Hogue is possibly the eighth son and tenth child of [6.1] Jean Marie Hogue and Marie Anne Casavant. He died as a young child at age two.
 
 Starting in generation 7, 11.32 Marcel Hogue labeled children who did not survive infancy with an “x” in their generation number. Joseph originally had generation number 7.3xx but his birth date of 1819 puts him at the end of the order in the family.
 

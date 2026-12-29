@@ -31,7 +31,7 @@ mother: 'Marie Amable Brodeur'
 
 partners:
   - spouse: 'Philippe Degray (Degre)'
-    union: '1772-m-amable-hogue Marie Reine Charby (Chearby)'
+    union: '1772-m-amable-hogue Philippe Degray (Degre)'
     spouse-parents: 'son of Philippe Degray and M. Josephe Bissonet'
     spouse-born:
     spouse-born-location:

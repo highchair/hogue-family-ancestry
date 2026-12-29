@@ -1,6 +1,6 @@
 ---
 layout: person
-slug: 1802-marguerite-hogue
+slug: 1801-marguerite-hogue
 name: 'Marguerite Hogue'
 full-name:
 alt-names: []
@@ -12,7 +12,7 @@ generation:
 revised-date: 2017-09-01
 
 born:
-  date: 'about 1802'
+  date: 'about 1801'
   location:
 baptized:
   date:
@@ -43,9 +43,9 @@ partners:
 
 ## About
 
-[7.5] Marguerite Hogue is the second daughter and sixth child of [6.1] Jean Marie Hogue and Marie Anne Casavant. She marries and has the child that we know of at about age 26.
+[7.5] Marguerite Hogue is the first daughter and fifth child of [6.1] Jean Marie Hogue and Marie Anne Casavant. She marries and has the child that we know of at about age 26.
 
-Sister [7.4] M. Catherine Marguerite share the same birth year, although Marguerite’s is a guess based on her declared age at date of census. The birth date could be off by a year, or she could be a twin. Though it is unlikely that one twin would have a recorded birth date and the other would not.
+Sister [7.6] M. Catherine Marguerite has a close birth year, although Marguerite’s is a guess based on her declared age at date of census. The birth date could be off by a year. Being declared 50 years old in the 1851 census puts her birth in 1801, although we can’t be sure that someone knew tracked their own age accurately.
 
 ## Notes
 

@@ -51,3 +51,19 @@ François is listed as a “<span lang="fr">Journalier</span>” (day laborer) o
 
 + **Marie and Marie Elisabeth** – [7.10] Marie Hogue is possibly the same person as [7.9] Marie Elizabeth. [11.32] Marcel found a “PRDH” baptismal file for “Marie Elisabeth,” but no burial file. The opposite is true for “Marie” and they share the same month and year for a possible death.
 + **Children 7.14 through 7.17** — [11.32] Marcel found no birth or death information for children #s 7.14 to 7.17, but we do have marriage dates. Their birth order may not necessarily correspond to their dates of marriage, but that is the way they are currently listed.
+
+{% comment %}
+Children have been renumbered from the original Marcel Hogue-prepared sheets:
+
+Name              B./Bap  Orig #  New #
+1. M. Elisabeth   1796    7.9     7.11.1
+2. Marie          1796    7.10    7.11.2
+3. M. Angelique   1799    7.11    7.12
+4. M. Noville     1801    7.11.2  7.13
+5. Francois       1802    7.11.5  7.14
+6. Julie          ?       7.12    7.15
+7. Marie          ?       7.13    7.16
+8. Antoine        1807    7.14    7.17
+9. Sophie         ?       7.15    7.18
+
+{% endcomment %}

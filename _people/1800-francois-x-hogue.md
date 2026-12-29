@@ -7,8 +7,8 @@ alt-names: []
 alt-spelling: []
 generation:
   major: 7
-  display: '7.3x'
-  sort: 7031
+  display: '7.4'
+  sort: 7040
 revised-date: 2017-08-01
 
 born:
@@ -33,12 +33,9 @@ partners: []
 
 ---
 
-
 ## About
 
-[7.3x] Francois Xavier Hogue is the fourth son and fourth child of [6.1] Jean Marie Hogue and Marie Anne Casavant but he died in infancy, living to be about two months old.
-
-Starting in generation 7, 11.32 Marcel Hogue labeled children who did not survive infancy with an “x” in their generation number.
+[7.4] Francois Xavier Hogue is the fourth son and fourth child of [6.1] Jean Marie Hogue and Marie Anne Casavant but he died in infancy, living to be about two months old.
 
 ## Notes
 

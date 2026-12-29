@@ -42,6 +42,6 @@ mother: 'Marie Amable Brodeur'
 
 ## About
 
-[6.5] Jean Baptiste is the third son and fifth child of Jean Marie Hogue and Marie Amable Brodeur. Jean Baptiste is the last child of the couple that we know of. No marriage record was found, which makes us wonder if he survived until adulthood.
+[6.5] Jean Baptiste is the third son and fifth child of Jean Marie Hogue and Marie Amable Brodeur. Jean Baptiste is the last child of the couple that we know of.
 
 At the time of this writing, no spouse or children of Jean Baptiste are known.

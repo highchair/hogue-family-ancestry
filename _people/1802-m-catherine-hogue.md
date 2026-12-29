@@ -7,8 +7,8 @@ alt-names: []
 alt-spelling: []
 generation:
   major: 7
-  display: '7.4'
-  sort: 7040
+  display: '7.6'
+  sort: 7060
 revised-date: 2017-09-01
 
 born:
@@ -45,4 +45,4 @@ partners:
 
 ## About
 
-[7.4] Marie Catherine Hogue is the first daughter and fifth child of [6.1] Jean Marie Hogue and Marie Anne Casavant. Children of this union are unknown at the time of this writing.
+[7.6] Marie Catherine Hogue is the second daughter and sixth child of [6.1] Jean Marie Hogue and Marie Anne Casavant. Children of this union are unknown at the time of this writing.

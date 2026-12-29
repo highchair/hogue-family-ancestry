@@ -31,7 +31,7 @@ mother: 'Marie Jeanne Loiselle'
 
 partners:
   - spouse: 'Pierre Giard'
-    union: 'unknown-m-louise-hogue Pierre Giard'
+    union: 'unk-m-louise-hogue Pierre Giard'
     spouse-parents: 'son of Gabriel Giard and M-Madeleine Lecompte Lavimodiere'
     spouse-born:
     spouse-born-location:
