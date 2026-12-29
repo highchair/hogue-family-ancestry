@@ -31,7 +31,7 @@ mother: 'Marie Anne Casavant'
 
 partners:
   - spouse: 'Ambroise (Antoine) Dumas'
-    union: '1802-marguerite-hogue Ambroise (Antoine) Dumas'
+    union: '1801-marguerite-hogue Ambroise (Antoine) Dumas'
     spouse-parents: 'son of Joseph Dumas and Marie Boissel (Brisset)'
     spouse-born: 'about 1788'
     spouse-born-location: 'Possibly the St. Hyacinth village area'
