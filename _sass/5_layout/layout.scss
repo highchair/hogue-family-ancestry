@@ -7,13 +7,18 @@
   &__main {
     padding: var(--gs-b) var(--gs-i);
   }
+  
+  /* Exception when this is a person layout */
+  &--person &__main {
+    padding: 0;
+  }
 
   &__footer {
     padding-block: var(--gs-b) var(--gs-i);
   }
 }
 
-#content {
+#content:not(.person) {
   margin-inline: auto;
   max-width: 40em;
 }

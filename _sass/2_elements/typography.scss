@@ -16,6 +16,7 @@ h5, .h5,
 h6, .h6 {
   font-family: var(--ff-serif);
   font-weight: var(--fw-serif-custom-normal);
+  text-shadow: 0 -0.0625em 0.0625em var(--c-accent-fg);
   text-wrap: balance;
   text-wrap: pretty;
 }

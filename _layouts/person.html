@@ -65,8 +65,8 @@ layout: default
   {% assign mother_name = mother[0].name %}
 {%- endif -%}
 
-<header class="person__header{% if page.generation.major %} gen--{{ page.generation.major }}{% endif %} tear--{{ page.slug | slice: 0, 4 | plus: 0 | modulo: 4 }}">
-  <h1 class="person__title" data-name="{{ person_name }}">{{ person_name }}</h1>
+<header class="person__section person__header{% if page.generation.major %} gen--{{ page.generation.major }}{% endif %} tear--{{ page.slug | slice: 0, 4 | plus: 0 | modulo: 4 }}">
+  <h1 class="person__name" data-name="{{ person_name }}">{{ person_name }}</h1>
   {% if page.alt-names.size > 0 %}<p>Also known as: {% for alt in page.alt-names %}{% unless forloop.first %}, {% endunless %}{{ alt }}{% endfor %}</p>{% endif %}
   {% if page.alt-spelling.size > 0 %}<p>Alternate spelling(s): {% for spell in page.alt-spelling %}{% unless forloop.first %}, {% endunless %}{{ spell }}{% endfor %}</p>{% endif %}
 
@@ -93,11 +93,11 @@ layout: default
   </dl>
 </header>
 
-<h2 class="person__header">Relationships</h2>
-
-<dl class="person__dl person__rels">
+<section class="person__section person__rels v-rhythm">
+  <h2 class="person__h">Relationships</h2>
+  <dl class="person__dl person__rels">
 {% if page.father or page.mother %}
-  <dt>Parent{% if page.father and page.mother %}s{% endif %}</dt>
+    <dt>Parent{% if page.father and page.mother %}s{% endif %}</dt>
   {% if page.father %}<dd data-parent="{{ father_name }}" {% if father[0].name %}data-parent-id="{{ father[0].slug }}"{% endif %}>{% include snippets/person-link.html string=page.father %}</dd>{% else %}<dd>Father unknown</dd>{% endif %}
   {% if page.mother %}<dd data-parent="{{ mother_name }}" {% if mother[0].name %}data-parent-id="{{ mother[0].slug }}"{% endif %}>{% include snippets/person-link.html string=page.mother %}</dd>{% else %}<dd>Mother unknown</dd>{% endif %}
 {% endif %}
@@ -115,49 +115,51 @@ layout: default
   {%- endif -%}
 {%- endfor -%}
 {%- if siblings.size > 1 -%}
-  <dt>Siblings{% if siblings.size > 1 %} and Step-siblings{% endif %}</dt>
-  <dd>
-    <ul role="list" class="person__siblings">
+    <dt>Siblings{% if siblings.size > 1 %} and Step-siblings{% endif %}</dt>
+    <dd>
+      <ul role="list" class="person__siblings">
   {%- for sib in siblings -%}
     {%- for child in sib.children -%}
-      <li>{{ child.generation }} {% if child.child == page.slug %}<s aria-current="page">{% endif %}{% include snippets/person-link.html string=child.child %}{% if child.child == page.slug %}</s>{% endif %}</li>
+        <li>{{ child.generation }} {% if child.child == page.slug %}<s aria-current="page">{% endif %}{% include snippets/person-link.html string=child.child %}{% if child.child == page.slug %}</s>{% endif %}</li>
     {%- endfor -%}
   {%- endfor -%}
-    </ul>
-  </dd>
+      </ul>
+    </dd>
 {%- endif -%}
-</dl>
+  </dl>
+</section>
 
 {%- comment -%}
   Partners: Loop over one or more and output bio information if available
 {%- endcomment -%}
 {%- if page.partners.size > 0 -%}
+<section class="person__section person__partners v-rhythm">
   {%- for partner in page.partners -%}
     {%- assign found_partner = site.people | where: 'slug', partner.spouse -%}
     {%- assign union = site.data.children | where: 'partnership', partner.union -%}
     {%- if forloop.first -%}
-<h3 class="person__header">Partner{% if page.partners.size > 1 %}s{% endif %}{% if union[0].children .size > 0 %} and Children{% endif %}</h3>
-<dl class="person__rels person__partners">
+  <h3 class="person__h">Partner{% if page.partners.size > 1 %}s{% endif %}{% if union[0].children .size > 0 %} and Children{% endif %}</h3>
+  <dl class="person__rels person__partners">
     {%- endif -%}{% comment %} End forloop.first {% endcomment %}
-  <dt>Partner</dt>
-  <dd>
-    <h4 class="person__header">{% include snippets/person-link.html string=partner.spouse %}</h4>
-    <dl class="person__dl person__partner__metadata">
+    <dt>Partner</dt>
+    <dd>
+      <h4 class="person__h">{% include snippets/person-link.html string=partner.spouse %}</h4>
+      <dl class="person__dl person__partner__metadata">
       {%- if partner.spouse-parents or partner.spouse-born or union[0].union-date or partner.spouse-death -%}
         {%- if partner.spouse-parents -%}<dt>Parents</dt><dd>{{ partner.spouse-parents }}</dd>{%- endif -%}
         {%- if partner.spouse-born -%}<dt>Born</dt><dd>{{ partner.spouse-born | date: "%e %B %Y" }}{% if partner.spouse-born-location %}, {{ partner.spouse-born-location }}{% endif %}</dd>{%- endif -%}
         {%- if union[0].union-date -%}
-      <dt>Marriage</dt>
-      <dd>{{ union[0].union-date | date: "%e %B %Y" }}{% if union[0].union-location %}, {{ union[0].union-location }}{% endif %}</dd>
+        <dt>Marriage</dt>
+        <dd>{{ union[0].union-date | date: "%e %B %Y" }}{% if union[0].union-location %}, {{ union[0].union-location }}{% endif %}</dd>
         {%- else -%}
           {%- if partner.union-date -%}
-      <dt>Marriage</dt>
-      <dd>{{ partner.union-date | date: "%e %B %Y" }}{% if partner.union-location %}, {{ partner.union-location }}{% endif %}</dd>
+        <dt>Marriage</dt>
+        <dd>{{ partner.union-date | date: "%e %B %Y" }}{% if partner.union-location %}, {{ partner.union-location }}{% endif %}</dd>
           {%- endif -%}
         {%- endif -%}{% comment %} End union[0].union-date {% endcomment %}
         {%- if partner.spouse-death -%}
-      <dt>{% if partner.spouse-death %}Died{% endif %}{% if partner.spouse-death and partner.spouse-buried %} / {% endif %}{% if partner.spouse-buried %}Buried{% endif %}</dt>
-      <dd>{{ partner.spouse-death | date: "%e %B %Y" }}{% if partner.spouse-buried %}, {{ partner.spouse-buried }}{% endif %}</dd>
+        <dt>{% if partner.spouse-death %}Died{% endif %}{% if partner.spouse-death and partner.spouse-buried %} / {% endif %}{% if partner.spouse-buried %}Buried{% endif %}</dt>
+        <dd>{{ partner.spouse-death | date: "%e %B %Y" }}{% if partner.spouse-buried %}, {{ partner.spouse-buried }}{% endif %}</dd>
         {%- endif -%}{% comment %} End partner.spouse-death {% endcomment %}
       {%- endif -%}{% comment %} End partner.spouse-parents or partner.spouse-born or union[0].union-date or partner.spouse-death {% endcomment %}
       {%- comment -%}
@@ -166,22 +168,23 @@ layout: default
       {%- if union[0] -%}
         {%- for child in union[0].children -%}
           {%- if forloop.first -%}
-      <dt>Children</dt>
-      <dd>
-        <ol>
+        <dt>Children</dt>
+        <dd>
+          <ol>
           {%- endif -%}
-          <li>{% include snippets/person-link.html string=child.child %}</li>
+            <li>{% include snippets/person-link.html string=child.child %}</li>
           {%- if forloop.last -%}
-        </ol>
-      </dd>
+          </ol>
+        </dd>
           {%- endif -%}
         {%- endfor -%}
       {%- endif -%}{% comment %} End if union[0] {% endcomment %}
-    </dl>
-  </dd>
+      </dl>
+    </dd>
   {%- endfor -%}{% comment %} End partner in page.partners {% endcomment %}
 {%- endif -%}
-</dl>
+  </dl>
+</section>
 
 {%- assign father_media = site.media | where_exp: "item", "item.people contains page.slug" -%}
 {%- assign mother_media = "" | split: "" -%}
@@ -191,15 +194,15 @@ layout: default
 {%- endfor -%}
 {%- assign media_items = father_media | concat: mother_media | uniq | sort: "date" -%}
 {%- if media_items.size > 0 -%}
-<div class="gallery">
-  <h2 class="person__header">Images & Media</h2>
-  <ul role="list">
+<section class="person__section gallery v-rhythm">
+  <h2 class="person__h">Images & Media</h2>
+  <ul role="list" class="gallery__list">
 {%- for media in media_items -%}
-  <li><figure>
-    <img src="{{ site.media_source }}{{ media.media }}" alt="" />
+  <li><figure class="gallery__item">
+    <img src="{{ site.media_source }}{{ media.media }}" alt="" loading="lazy" decoding="async" />
     <figcaption>
-      <dl class="person__definition">
-        <dt>Caption</dt>
+      <dl class="person__dl gallery__dl">
+        <dt class="sr-only">Caption</dt>
         <dd>{{ media.caption }}</dd>
       {%- if media.location -%}
         <dt>Location</dt>
@@ -213,18 +216,18 @@ layout: default
   </figure></li>
 {%- endfor -%}
   </ul>
-</div>
+</section>
 
 {%- endif -%}
-<section class="person__content v-rhythm">
+<section class="person__section person__content v-rhythm">
 
   {{ page.content }}
 
 </section>
 
 {%- if page.timeline.size > 0 -%}
-<section class="person__timeline v-rhythm">
-  <h2 id="timeline" class="person__header">Timeline</h2>
+<section class="person__section person__timeline v-rhythm">
+  <h2 id="timeline" class="person__h">Timeline</h2>
   <dl class="person__metadata">
   {%- for item in page.timeline -%}
     <dt class="{{ item.event }}">{{ item.date | date: "%e %B %Y" }}</dt>
@@ -237,8 +240,8 @@ layout: default
 {%- endif -%}
 
 {%- if page.father and page.mother -%}
-<section class="person__lineage v-rhythm">
-  <h2 id="lineage" class="person__header">Lineage</h2>
+<section class="person__section person__lineage v-rhythm">
+  <h2 id="lineage" class="person__h">Lineage</h2>
   <ol class="person__lineage" reversed>
   {% comment %} This currently loops 18 generations deep {% endcomment %}
   {%- for counter in (0..17) -%}
@@ -265,7 +268,7 @@ layout: default
 </section>
 {%- endif -%}
 
-<footer class="person__footer">
+<footer class="person__section person__footer">
 {% if page.revised-date %}
   <p><i><b>Last revised/updated</b> {{ page.revised-date | date: "%e %B %Y" }}</i></p>
 {% endif %}

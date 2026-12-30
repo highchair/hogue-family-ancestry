@@ -1,0 +1,38 @@
+.gallery {
+  background-color: var(--c-accent-fg);
+  margin-block: var(--gs-b);
+  padding-block: calc( var(--gs-b) * 2 );
+
+  .person__h {
+    padding-inline: var(--gs-i);
+  }
+
+  /*ul*/ &__list {
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: flex-start;
+    gap: var(--gs-i);
+    overflow-x: auto;
+    padding-inline: var(--gs-i);
+    scroll-snap-type: x mandatory;
+    scroll-padding: 50%;
+
+    li {
+      scroll-snap-align: center;
+    }
+  }
+
+  /*figure*/ &__item {
+
+    img {
+      flex: 0 0 auto;
+      height: 62vmin; // shared row height
+      width: auto;   // preserves ratio
+      max-width: none;
+    }
+
+    figcaption {
+      font-size: 87.5%;
+    }
+  }
+}

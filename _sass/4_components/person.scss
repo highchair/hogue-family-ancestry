@@ -1,8 +1,28 @@
 .person {
+  display: grid;
+  grid-template-columns:
+    [full-start] minmax(0, 1fr)
+    [content-start] minmax(0, 40em)
+    [content-end] minmax(0, 1fr)
+    [full-end];
+  
+  > * {
+    grid-column: content;
+    margin-inline: var(--gs-i);
+  }
+  
+  > .gallery {
+    grid-column: full;
+    margin-inline: 0;
+  }
 
-  &__header {
+  &__section {
     margin-block-end: var(--v-rhythm);
   }
+
+  /*header*/ &__header {}
+
+  /*h1*/ &__name {}
 
   /*dl*/ &__metadata {}
 
