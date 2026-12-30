@@ -3,6 +3,7 @@ layout: post
 title: 'Additional Source Material'
 date: 2015-10-20
 author: 1947-marcel-g-hogue
+summary: 'Additional source material on Canadian history, notaries, the <span lang="fr">Filles du Roi</span> and other topics, with notes on what each source covers.'
 ---
 
 ## Canadian History

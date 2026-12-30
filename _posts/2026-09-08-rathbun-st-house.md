@@ -3,6 +3,7 @@ layout: post
 title: 'Rathbun Street House Moved to King Avenue'
 date: 2026-09-08
 author: 1947-marcel-g-hogue
+summary: 'Childhood memories of Wood Avenue and then Rathbun Street in Blackstone, where our family filled an uncle-owned triple-decker house, and how it was moved to King Avenue when the nearby church wanted to expand.'
 ---
 
 My life really begins on Wood Avenue, Woonsocket, Rhode Island. At least that is where I go after being born. My parents were living in an apartment (the house may still be there) that they moved into after getting married. This is not from any memory, but rather from pictures that they took of those first few years we were at that location.

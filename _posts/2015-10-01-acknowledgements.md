@@ -3,6 +3,7 @@ layout: post
 title: 'Acknowledgements and References'
 date: 2015-10-01
 author: 1947-marcel-g-hogue
+summary: 'The sources and people behind this research, from the American-French Genealogical Society in Woonsocket to the cousins and correspondents who shared their family histories.'
 ---
 
 ## Acknowledgements

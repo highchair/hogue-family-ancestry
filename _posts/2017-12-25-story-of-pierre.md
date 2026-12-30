@@ -3,6 +3,7 @@ layout: post
 title: 'The Story of Pierre (1648–1725)'
 date: 2017-12-25
 author: 1947-marcel-g-hogue
+summary: 'Pierre Hogue leaves St. Malo, France, to arrive in New France (now Canada) in 1672 to marry and raise a family. Along the way, his wife Jeanne Theodore proves to be a shrewd real estate dealer who pays off his debts.'
 ---
 
 {% comment %}

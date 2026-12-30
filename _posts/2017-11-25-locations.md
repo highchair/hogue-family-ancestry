@@ -3,6 +3,7 @@ layout: post
 title: 'Locations of our Ancestors'
 date: 2017-11-25
 author: 1947-marcel-g-hogue
+summary: 'Where the Hogues came from: notes about Amiens in northern France and the villages near Montreal, along with some of the life and times they lived in. Francois Hogue (b. 1846) is the first to come to the United States.'
 ---
 
 So that you may get a sense, geographically speaking, of where the Hogues come from, allow me to briefly describe some of the locations of the towns and villages identified in this body of research, as well as the life and times the Hogues lived in.

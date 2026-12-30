@@ -1,0 +1,23 @@
+---
+layout: default
+title: Stories
+permalink: /stories/
+---
+
+<h1>{{ page.title }}</h1>
+
+<ul role="list" class="stories v-rhythm">
+{%- for post in site.posts -%}
+  {%- assign author = site.people | where: 'slug', post.author | first -%}
+  <li class="stories__item">
+    <h2 class="stories__title"><a href="{{ post.url }}">{{ post.title }}</a></h2>
+    <p class="stories__meta">
+      <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%-d %B %Y" }}</time>
+      {%- if post.author %} | By {% if author %}<a href="{{ author.url }}">{{ author.name }}</a>{% else %}{{ post.author }}{% endif %}{% endif %}
+    </p>
+    {%- if post.summary %}
+    <div class="stories__excerpt">{{ post.summary }}</div>
+    {%- endif %}
+  </li>
+{%- endfor -%}
+</ul>
