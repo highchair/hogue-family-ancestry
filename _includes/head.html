@@ -22,6 +22,9 @@
 {% comment %}<link href="/feed.xml" type="application/rss+xml" rel="alternate" title="Latest 12 updated Properties (RSS/Atom)">
 <link href="/anecdotes.xml" type="application/rss+xml" rel="alternate" title="Latest 24 anecdotes (RSS/Atom)">{% endcomment %}
 <title>{{ head-title }}</title>
+{%- if page.description -%}
+  <meta name="description" content="{{ page.description }}">
+{%- endif -%}
 {%- if page.layout == 'person' -%}
   {% include schema.html %}
 {%- endif -%}

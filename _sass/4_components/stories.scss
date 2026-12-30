@@ -1,0 +1,21 @@
+.stories {
+  padding-block: var(--v-rhythm);
+
+  &__item + &__item {
+    border-block-start: 0.5px solid var(--c-border);
+    padding-block-start: var(--v-rhythm);
+  }
+
+  &__title {
+    font-size: var(--fts-h3);
+  }
+
+  &__meta {
+    font-size: var(--fts-sm);
+    padding-block: calc( var(--gs-b) * 0.25 );
+  }
+
+  &__excerpt {
+    padding-block-start: var(--gs-b);
+  }
+}

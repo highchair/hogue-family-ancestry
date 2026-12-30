@@ -79,10 +79,10 @@
   // Grid spacing
   --gs-b: var(--space-m);
   --gs-i: var(--space-s-m);
-  --gs-bs: var(--gs-b);
-  --gs-be: var(--gs-b);
-  --gs-is: var(--gs-i);
-  --gs-ie: var(--gs-i);
+  --gs-bs: var(--gs-b); // block start
+  --gs-be: var(--gs-b); // block end
+  --gs-is: var(--gs-i); // inline start
+  --gs-ie: var(--gs-i); // inline end
   --gs-block: var(--gs-b);
   --gs-inline: var(--gs-i);
 
