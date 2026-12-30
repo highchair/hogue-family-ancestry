@@ -9,6 +9,7 @@ generation:
   major: 9
   display: '9.24'
   sort: 9024
+  prime: ★
 revised-date: 2016-12-21
 
 born:

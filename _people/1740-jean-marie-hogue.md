@@ -9,6 +9,7 @@ generation:
   major: 5
   display: 5.4
   sort: 5040
+  prime: ★
 revised-date: 2013-12-23
 
 born:

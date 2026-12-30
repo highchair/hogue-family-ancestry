@@ -9,6 +9,7 @@ generation:
   major: 2
   display: 2.1
   sort: 2010
+  prime: ★
 revised-date: 2013-05-11
 
 father: 1625-jean-hogue

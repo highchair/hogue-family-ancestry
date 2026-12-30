@@ -4,12 +4,11 @@ name: 'Jean Hogue'
 full-name:
 alt-names: []
 alt-spelling: []
-major_generation: 1
-generation: 1.0
 generation:
   major: 1
   display: '1.1'
   sort: 1010
+  prime: ★
 revised-date: 2013-03-27
 
 father:

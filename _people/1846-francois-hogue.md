@@ -9,6 +9,7 @@ generation:
   major: 8
   display: '8.17'
   sort: 8017
+  prime: ★
 revised-date: 2016-09-20
 
 born:

@@ -9,6 +9,7 @@ generation:
   major: 3
   display: 3.4
   sort: 3040
+  prime: ★
 revised-date: 2013-06-27
 
 father: 1648-pierre-hogue

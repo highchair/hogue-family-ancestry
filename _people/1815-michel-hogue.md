@@ -9,6 +9,7 @@ generation:
   major: 7
   display: '7.9'
   sort: 7090
+  prime: ★
 revised-date: 2013-12-23
 
 born:

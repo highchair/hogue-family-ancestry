@@ -9,6 +9,7 @@ generation:
   major: 6
   display: 6.1
   sort: 6010
+  prime: ★
 revised-date: 2013-12-23
 
 born:
