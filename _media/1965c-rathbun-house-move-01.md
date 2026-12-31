@@ -1,4 +1,6 @@
 ---
+title: 'Rathbun Street house up on pilings and jacks, ready to move'
+summary:
 media: 1965c-rathbun-house-move-01.jpg
 people: []
 date: 1965-06-01

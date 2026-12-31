@@ -1,4 +1,6 @@
 ---
+title: 'Portrait of 20 year old Juvenile Champagne, circa 1900'
+summary:
 media: 1900-juvenie-champagne.jpg
 people: [ 'Juvenile “Juvenie“ Champagne' ]
 date: 1900-01-01

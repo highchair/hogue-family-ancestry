@@ -1,4 +1,6 @@
 ---
+title: 'Marcel, Lorraine, and Roger at Easter 1955'
+summary:
 media: 1955-marcel-lorraine-roger-easter.jpg
 people: [ 1947-marcel-g-hogue, 1950-lorraine-g-hogue, 1952-roger-a-hogue ]
 date: 1955-04-01

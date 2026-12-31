@@ -1,4 +1,6 @@
 ---
+title: 'Candid photo of the (gen. 11) kids on the steps, circa 1963'
+summary:
 media: 1963-damase-lucille-hogue-kids.jpg
 people: [ 1947-marcel-g-hogue, 1950-lorraine-g-hogue, 1952-roger-a-hogue, 1955-denis-o-hogue, 1957-collette-a-m-hogue, 1959-jocelyn-j-hogue, 1962-leon-j-hogue ]
 date: 1963-05-01

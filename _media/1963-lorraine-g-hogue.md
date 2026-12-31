@@ -1,4 +1,6 @@
 ---
+title: 'Lorraine in the backyard, circa 1963'
+summary:
 media: 1963-lorraine-g-hogue.jpg
 people: [ 1950-lorraine-g-hogue ]
 date: 1963-11-01

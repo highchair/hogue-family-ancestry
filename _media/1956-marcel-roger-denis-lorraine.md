@@ -1,4 +1,6 @@
 ---
+title: 'Baby Denis in the highchair, circa 1956'
+summary:
 media: 1956-marcel-roger-denis-lorraine.jpg
 people: [ 1947-marcel-g-hogue, 1950-lorraine-g-hogue, 1952-roger-a-hogue, 1955-denis-o-hogue ]
 date: 1956-01-01

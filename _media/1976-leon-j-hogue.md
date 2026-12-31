@@ -1,4 +1,6 @@
 ---
+title: 'A new jacket for Leon at Christmas'
+summary:
 media: 1976-leon-j-hogue.jpg
 people: [ 1962-leon-j-hogue ]
 date: 1976-12-25

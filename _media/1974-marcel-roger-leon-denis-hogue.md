@@ -1,4 +1,6 @@
 ---
+title: 'The (gen. 11) Hogue boys at Christmas'
+summary:
 media: 1974-marcel-roger-leon-denis-hogue.jpg
 people: [ 1947-marcel-g-hogue, 1952-roger-a-hogue, 1955-denis-o-hogue, 1962-leon-j-hogue ]
 date: 1974-12-01

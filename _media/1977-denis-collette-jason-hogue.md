@@ -1,4 +1,6 @@
 ---
+title: 'Denis, Collette, and Jason in 1977'
+summary:
 media: 1977-denis-collette-jason-hogue.jpg
 people: [ 1955-denis-o-hogue, 1957-collette-a-m-hogue, 1975-jason-c-hogue ]
 date: 1977-12-25

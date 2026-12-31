@@ -1,4 +1,6 @@
 ---
+title: 'Collette at 1 year old'
+summary:
 media: 1958-collette-a-m-hogue.jpg
 people: [ 1957-collette-a-m-hogue ]
 date: 1958-09-01

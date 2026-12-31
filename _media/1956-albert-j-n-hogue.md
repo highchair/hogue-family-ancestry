@@ -1,4 +1,6 @@
 ---
+title: 'Albert and Gloria in the kitchen, circa 1956'
+summary:
 media: 1956-albert-j-n-hogue.jpg
 people: [ 1880-albert-j-n-hogue ]
 date: 1956-01-01

@@ -1,4 +1,6 @@
 ---
+title: 'Group photo with Albert, Juvenile, siblings, and children, 1950'
+summary:
 media: 1950-10-albert-juvenile-group.jpg
 people: [ 1880-albert-j-n-hogue, 'Juvenile “Juvenie“ Champagne' ]
 date: 1950-10-01

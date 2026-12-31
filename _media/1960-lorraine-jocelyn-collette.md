@@ -1,4 +1,6 @@
 ---
+title: 'The (gen. 11) girls, circa 1960'
+summary:
 media: 1960-lorraine-jocelyn-collette.jpg
 people: [ 1950-lorraine-g-hogue, 1957-collette-a-m-hogue, 1959-jocelyn-j-hogue ]
 date: 1960-06-01

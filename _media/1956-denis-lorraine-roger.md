@@ -1,4 +1,6 @@
 ---
+title: 'Denis, Lorraine, and Roger circa 1956'
+summary:
 media: 1956-denis-lorraine-roger.jpg
 people: [ 1950-lorraine-g-hogue, 1952-roger-a-hogue, 1955-denis-o-hogue ]
 date: 1956-06-01

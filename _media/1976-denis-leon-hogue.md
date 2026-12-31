@@ -1,4 +1,6 @@
 ---
+title: 'Denis and Leon in some cowboy-style shirts'
+summary:
 media: 1976-denis-leon-hogue.jpg
 people: [ 1955-denis-o-hogue, 1962-leon-j-hogue ]
 date: 1976-01-01

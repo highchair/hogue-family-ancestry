@@ -1,4 +1,6 @@
 ---
+title: 'Portrait of a growing family, 1952'
+summary:
 media: 1952-damase-lucille-hogue-3-kids.jpg
 people: [ 1923-damase-a-hogue, 1927-lucille-marcotte, 1947-marcel-g-hogue, 1950-lorraine-g-hogue, 1952-roger-a-hogue ]
 date: 1952-06-01

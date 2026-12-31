@@ -1,4 +1,6 @@
 ---
+title: 'Four kids all dressed up, circa 1959'
+summary:
 media: 1959-marcel-lorraine-roger-denis.jpg
 people: [ 1947-marcel-g-hogue, 1950-lorraine-g-hogue, 1952-roger-a-hogue, 1955-denis-o-hogue ]
 date: 1959-04-01

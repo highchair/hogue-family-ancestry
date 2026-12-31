@@ -1,4 +1,6 @@
 ---
+title: 'Group photo of the 13 grandkids of Albert and Juvenile, circa 1956'
+summary:
 media: 1956-albert-juvenile-grandkids.jpg
 people: [ 1880-albert-j-n-hogue, 1947-marcel-g-hogue, 1950-lorraine-g-hogue, 1952-roger-a-hogue, 1955-denis-o-hogue ]
 date: 1955-01-01

@@ -1,4 +1,6 @@
 ---
+title: 'Leon and dog, Duchess, circa 1974'
+summary:
 media: 1974-leon-j-hogue.jpg
 people: [ 1962-leon-j-hogue ]
 date: 1974-01-01

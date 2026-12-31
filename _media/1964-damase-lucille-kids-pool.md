@@ -1,4 +1,6 @@
 ---
+title: 'Pool time in the backyard, summer 1964'
+summary:
 media: 1964-damase-lucille-kids-pool.jpg
 people: [ 1947-marcel-g-hogue, 1950-lorraine-g-hogue, 1952-roger-a-hogue, 1955-denis-o-hogue, 1957-collette-a-m-hogue, 1959-jocelyn-j-hogue, 1962-leon-j-hogue ]
 date: 1964-07-01

@@ -1,4 +1,6 @@
 ---
+title: 'Leon, age two circa 1964'
+summary:
 media: 1964-leon-j-hogue.jpg
 people: [ 1962-leon-j-hogue ]
 date: 1964-01-01

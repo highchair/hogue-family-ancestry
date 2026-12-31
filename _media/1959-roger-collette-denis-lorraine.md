@@ -1,4 +1,6 @@
 ---
+title: 'Roger, Collette, Denis, & Lorraine circa 1959'
+summary:
 media: 1959-roger-collette-denis-lorraine.jpg
 people: [ 1950-lorraine-g-hogue, 1952-roger-a-hogue, 1955-denis-o-hogue, 1957-collette-a-m-hogue ]
 date: 1959-10-01

@@ -1,4 +1,6 @@
 ---
+title: 'Group photo of Albert & Juvenile’s nine boys (gen. 10)'
+summary:
 media: gen10-hogue-boys.jpg
 people: [ 1923-damase-a-hogue ]
 date: 1939-01-01

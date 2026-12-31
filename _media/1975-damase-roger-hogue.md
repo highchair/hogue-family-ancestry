@@ -1,4 +1,6 @@
 ---
+title: 'Roger and Dad, Damase Hogue'
+summary:
 media: 1975-damase-roger-hogue.jpg
 people: [ 1923-damase-a-hogue, 1952-roger-a-hogue ]
 date: 1975-01-01

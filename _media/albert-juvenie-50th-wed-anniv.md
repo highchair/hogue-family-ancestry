@@ -1,4 +1,6 @@
 ---
+title: 'Newspaper clipping of Albert & Juvenile on their 50th wedding anniversary'
+summary:
 media: 1950-albert-juvenie-50th-wed-anniv.jpg
 people: [ 1880-albert-j-n-hogue, 'Juvenile “Juvenie“ Champagne' ]
 date: 1950-11-28

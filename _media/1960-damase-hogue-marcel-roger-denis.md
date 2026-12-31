@@ -1,4 +1,6 @@
 ---
+title: 'The (gen. 11) boys with Damase, circa 1960'
+summary:
 media: 1960-damase-hogue-marcel-roger-denis.jpg
 people: [ 1923-damase-a-hogue, 1947-marcel-g-hogue, 1952-roger-a-hogue, 1955-denis-o-hogue ]
 date: 1960-06-01

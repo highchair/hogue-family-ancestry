@@ -1,4 +1,6 @@
 ---
+title: 'Candid portrait of Damase & Lucille’s family, circa 1960'
+summary:
 media: 1960-lucille-collette-lorraine-denis-damase-roger-marcel.jpg
 people: [ 1923-damase-a-hogue, 1927-lucille-marcotte, 1947-marcel-g-hogue, 1950-lorraine-g-hogue, 1952-roger-a-hogue, 1955-denis-o-hogue, 1957-collette-a-m-hogue, 1959-jocelyn-j-hogue ]
 date: 1960-06-01

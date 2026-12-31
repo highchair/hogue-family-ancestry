@@ -1,4 +1,6 @@
 ---
+title: 'Candid group photo with Juvenile, Rene, and Christian Hogue'
+summary:
 media: juvenie-sep-1943-group.jpg
 people: [ 'Juvenile “Juvenie“ Champagne' ]
 date: 1943-09-01
