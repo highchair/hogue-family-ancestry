@@ -199,7 +199,7 @@ layout: default
   <ul role="list" class="gallery__list">
 {%- for media in media_items -%}
   <li><figure class="gallery__item">
-    <img src="{{ site.media_source }}{{ media.media }}" alt="" loading="lazy" decoding="async" />
+    <img src="{{ site.media_source }}{{ media.media }}" alt="{{ media.summary | default: media.title | strip | escape }}" loading="lazy" decoding="async" />
     <figcaption>
       <dl class="person__dl gallery__dl">
         <dt class="sr-only">Caption</dt>
@@ -212,6 +212,7 @@ layout: default
         <dt>Date</dt>
         <dd>{{ media.display_date }}</dd>
       {%- endif -%}
+      </dl>
     </figcaption>
   </figure></li>
 {%- endfor -%}

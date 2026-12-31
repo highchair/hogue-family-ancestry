@@ -5,10 +5,10 @@
   {% else %}
     {% assign head-title = page.name | append: ' | ' | append: site.title %}
   {% endif %}
-{%- else if page.layout == 'post' -%}
+{%- elsif page.layout == 'post' or page.layout == 'media' -%}
   {% assign head-title = page.title %}
 {%- else -%}
-  {% assign head-title = site.title | append: ' | ' | append: site.title %}
+  {% assign head-title = page.title | default: site.title %}
 {%- endif -%}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
