@@ -31,7 +31,7 @@ father: 1880-albert-j-n-hogue
 mother: 'Juvenile “Juvenie” Champagne'
 
 partners:
-  - spouse: 'Lucille Marcotte'
+  - spouse: 'Lucille Marcotte' #Change this to her slug and photos will also match on Damase’s page
     union: '1923-damase-a-hogue 1927-lucille-marcotte'
     spouse-parents: 'daughter of Adjutor Marcotte and Marie Louise Laquerre'
     spouse-born: 1927-10-09

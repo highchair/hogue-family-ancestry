@@ -31,7 +31,7 @@ mother: 'Lucille Marcotte'
 
 partners:
   - spouse: 'Kevin Paul Boucher'
-    union: '1950-lorraine-g-hogue Kevin Paul Boucher'
+    #union: '1950-lorraine-g-hogue Kevin Paul Boucher'
     union-date: 1973-04-28
     union-location: 'St. Theresa’s Church, Blackstone, MA'
     spouse-parents: 'son of Victor C. Boucher & Winifred Hughes'

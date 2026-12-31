@@ -31,7 +31,7 @@ mother: 'Lucille Marcotte'
 
 partners:
   - spouse: 'Kim Ilene Murphy'
-    union: '1952-roger-a-hogue Kim Ilene Murphy'
+    #union: '1952-roger-a-hogue Kim Ilene Murphy'
     union-date: 1976-04-24
     union-location: 'Las Vegas, NV'
     spouse-parents: 'daughter of Eugene Murphy and Janice ?'

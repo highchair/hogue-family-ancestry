@@ -31,7 +31,7 @@ mother: 'Lucille Marcotte'
 
 partners:
   - spouse: 'Denise Laferriere'
-    union: '1947-marcel-g-hogue Denise Laferriere'
+    #union: '1947-marcel-g-hogue Denise Laferriere'
     spouse-parents: 'daughter of Lionel Laferriere and Mirza Beaudoin'
     spouse-born: 1948-09-13
     spouse-born-location: 'Woonsocket, Rhode Island'
