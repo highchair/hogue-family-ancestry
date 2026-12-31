@@ -1,0 +1,41 @@
+---
+layout: default
+---
+<section class="media-item v-rhythm">
+  <h1>{{ page.title | strip }}</h1>
+
+  <figure>
+    <img src="{{ site.media_source | append: page.media | relative_url }}" alt="" loading="lazy" />
+    <figcaption>
+      <dl class="person__dl media-item__dl">
+        <dt class="sr-only">Caption</dt>
+        <dd>{{ page.caption }}</dd>
+      {%- if page.location -%}
+        <dt>Location</dt>
+        <dd>{{ page.location }}</dd>
+      {%- endif -%}
+      {%- if page.display_date -%}
+        <dt>Date</dt>
+        <dd>{{ page.display_date }}</dd>
+      {%- endif -%}
+    </figcaption>
+  </figure>
+
+{% if page.people.size > 0 %}
+  <ul class="media-item__people" role="list">
+  {%- for id in page.people -%}
+    {%- assign person = site.people | where: "slug", id | first -%}
+    {%- if person -%}
+      <li>{%- include snippets/person-link.html string=person.slug -%}</li>
+    {%- endif -%}
+  {%- endfor -%}
+  </ul>
+{% endif %}
+
+</section>
+<footer class="media-item__footer">
+  <nav aria-label="Media">
+    {% if page.previous %}<a href="{{ page.previous.url | relative_url }}" rel="prev">Older: {{ page.previous.title }}</a>{% endif %}
+    {% if page.next %}<a href="{{ page.next.url | relative_url }}" rel="next">Newer: {{ page.next.title }}</a>{% endif %}
+  </nav>
+</footer>

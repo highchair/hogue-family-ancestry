@@ -2,6 +2,6 @@
   <a href="{% link index.html %}"{% if page.url == '/' %} aria-current="true"{% endif %}>Hogue Family</a>
   <ul role="list">
     <li><a href="{% link stories.html %}"{% if page.url == '/stories/' %} aria-current="true"{% endif %}>Stories</a></li>
-    <li><a href="#">Photos</a></li>
+    <li><a href="{% link photos.html %}"{% if page.url == '/media/' %} aria-current="true"{% endif %}>Photos</a></li>
   </ul>
 </nav>

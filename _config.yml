@@ -45,7 +45,9 @@ collections:
     output: true
     permalink: /person/:slug/
   media:
-    output: false
+    output: true
+    sort_by: date
+    permalink: /media/:name/
   posts:
     output: true
     permalink: /posts/:slug/
@@ -56,6 +58,11 @@ defaults:
       type: "people"
     values:
       layout: person
+  - scope:
+      path: ""
+      type: "media"
+    values:
+      layout: media
 
 sass:
   sass_dir: _sass
