@@ -18,7 +18,12 @@
   }
 }
 
-#content:not(.person) {
+#content {
   margin-inline: auto;
   max-width: 40em;
+}
+
+#content.person,
+.media-grid__body #content {
+  max-width: unset;
 }
