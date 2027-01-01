@@ -17,7 +17,7 @@ I’m not sure who owned the property before Andre, or how long he had it, what 
 As for me, I don’t recall any traumatic events in my young life, so I have to assume I had a pretty good childhood. No bad memories, no scars, no hospitalizations, no broken bones of any consequence — pretty uneventful I guess. Photographs show me outdoors “with my cousins” playing in the dirt or snow in and around the house, basically all smiles and having fun, doing things kids without a care in the world do — all the usual stuff, and pretty much completely unaware of the rest of the world outside “the compound”; the house and the church grounds. Country bumpkin. Completely isolated and insulated on my “little island” (the house was on a small hill) across the street from Harpin’s Tire shop.
 
 <figure class="">
-  <img src="{{ site.media_source }}1965c-rathbun-house-move-01.jpg" alt="" />
+  <img src="{{ site.media_source }}1965-rathbun-house-move-01.jpg" alt="" />
   <figcaption>The house at 632 Rathbun Street is jacked up and ready to begin its move.</figcaption>
 </figure>
 
@@ -31,20 +31,27 @@ Grades 5, 6, 7, and 8 are in the “new” school, a concrete block building rec
 
 Anyway, 1956 or so, and Aurelie and Raymond decide to move to Worcester, Massachusetts, so that Raymond could be closer to his workplace. (I’m guessing. I'm a little kid, what do I know.) My cousin Leo must have been around 8 years old or so by his recollection, and I lost my playmate. When Aurelie and Raymond moved out, the Hogue clan moved downstairs to the first floor. The family was growing. There’s Mom and Dad, me, Lorraine, Roger, Denis, and Collette was probably on the way at about this time. Jocelyn and Leon would follow in 1960 and 1962 respectively, and Rathbun street was our home until “The Big Move.”
 
+I met Denise Laferriere in 1964 at her sister’s wedding, and I was there because her sister married my cousin, my mother’s brother’s kid Richard Marcotte. We dated until I left for Quinsigamond Community College in September 1965 and lived with Aurelie in Worcester. I graduate High school in 1965. The Hogue's are still on Rathbun Street.
+
 <figure class="">
-  <img src="{{ site.media_source }}1965c-rathbun-house-move-02.jpg" alt="" />
+  <img src="{{ site.media_source }}1965-rathbun-house-move-02.jpg" alt="" />
   <figcaption>The house is on the move, in the street, with a worker keeping power lines out of the way.</figcaption>
 </figure>
 
 ## The Big Move
 
-1964 and I’m away in college living with Aurelie and Raymond, (life in “the Big City”) so what follows is a whole bunch of assumptions and conjecture. As I said earlier, the house was located right next door to St. Theresa’s Church, and along with the grade school and “Convent” buildings, occupied the corner of Rathbun Street and Carter Avenue. My whole world growing up.
+The fall of 1965 and I’m away in college living with Aurelie and Raymond, (life in “the Big City”) so what follows is a whole bunch of assumptions and conjecture. As I said earlier, the house was located right next door to St. Theresa’s Church, and along with the grade school and “Convent” buildings, occupied the corner of Rathbun Street and Carter Avenue. My whole world growing up.
 
 About this time, the church decided it needed a place to build a new church, so the property next door seemed the perfect solution. Uncle Andre must have been approached by the church leaders at some point, and he agreed to sell the land to the church, but sold the house to Mom and Dad (oral history states the price at $1) with the stipulation that they pay to have the house moved to its present location on King Avenue.
 
 Who owned the land on King Avenue, who bought it from whom and for what amount, is unknown to me. I am assuming that the entire lot of land at one time may have been owned by “Pepere” Marcotte, from his house on Carter Avenue all the way up King Avenue to Montcalm Avenue, and used as pasture for his cows. However, it’s possible that he may have given up on the dairy business at some point, and the land divided into lots and sold off, and maybe Uncle Andre bought that small portion from him and then subsequently sold it to Mom and Dad. I just don’t know. Pepere Marcotte may have received the land when he married Marie Louise from his Father-in-law, Leo Laquerre, who had a successful ice business supplying ice for the area residences that were lucky enough to have “ice boxes,” the newest thing that “refrigerated” food.
 
-When I came home from college in 1966, the house had been moved and the Hogues continued to live on the first floor, which now contained a finished basement and boys bedroom. And the rest is history, as they say. The Hogue clan stayed put for the next 30 years or so until slowly, one by one, my siblings and I leave the nest, as is the way of things. Life scattered us all around at various points in our lives to North Smithfield, Bellingham, Woonsocket, Blackstone, and Pascoag.
+<figure class="">
+  <img src="{{ site.media_source }}1965-06-16-rathbun-house-move-clipping.jpg" alt="" />
+  <figcaption>Page 46 of The Woonsocket Call And Evening Reporter, published in Woonsocket, Rhode Island, on Wednesday, June 16th, 1965.</figcaption>
+</figure>
+
+When I came home from college in June of 1966, the house had been moved and the Hogues continued to live on the first floor, which now contained a finished basement and boys bedroom. And the rest is history, as they say. The Hogue clan stayed put for the next 30 years or so until slowly, one by one, my siblings and I leave the nest, as is the way of things. Life scattered us all around at various points in our lives to North Smithfield, Bellingham, Woonsocket, Blackstone, and Pascoag.
 
 The house saw many changes, and had many people come and go. I will always remember it as a happy place, with loud and chaotic family holiday gatherings, joyous birthday parties, and fond memories of a simpler time. Now, that old house enters into a new chapter, as grandchildren and new renters begin their lives and take up residence and occupy its floors, making new memories and new stories to tell. If only those old walls could talk, I would love to hear what they had to say.
 
@@ -58,5 +65,6 @@ The house saw many changes, and had many people come and go. I will always remem
   <figcaption>1940–1948 Sanborn Insurance Map, Plate 5, Library of Congress. Harris Pond is shown to the right and the “Spring Water Ice Co.” is shown on the same plot as 43 Cartier Avenue, owned by Leo Laquerre.</figcaption>
 </figure>
 
+ I then “ship out” for military service in October of 1966, leaving from the Providence Railroad Station bound for South Carolina.
 
 _8 King Street is still in the family, under ownership and management of Billy Castonguay and Kara (Boucher) Castonguay. [Lorraine Boucher (Hogue)]({% link _people/1950-lorraine-g-hogue.md %}) lives on the first floor and her grand-daughters have taken turns on other floors as part of their move out of the house and into renting their own places._
