@@ -34,6 +34,6 @@
   }
 
   &__footer {
-    padding-block: var(--gs-b) calc( var(--gs-b) * 2 );
+    padding-block-end: calc( var(--gs-b) * 2 );
   }
 }

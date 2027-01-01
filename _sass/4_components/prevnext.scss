@@ -1,0 +1,23 @@
+.prevnext {
+  display: flex;
+  flex-flow: column;
+  align: flex-start;
+  gap: var(--gs-i);
+
+  // 640px
+  @media (min-width: 40rem) {
+    flex-flow: row wrap;
+
+    a {
+      flex: 0 1 calc( 50% - (var(--gs-i) * 0.5) );
+    }
+  }
+
+  &__prev {}
+
+  &__next {}
+
+  &__label {
+    font-weight: var(--fw-sans-custom-light);
+  }
+}

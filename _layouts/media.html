@@ -35,8 +35,14 @@ layout: default
 
 </section>
 <footer class="media-item__footer">
-  <nav aria-label="Media">
-    {% if page.previous %}<a href="{{ page.previous.url | relative_url }}" rel="prev">Older: {{ page.previous.title }}</a>{% endif %}
-    {% if page.next %}<a href="{{ page.next.url | relative_url }}" rel="next">Newer: {{ page.next.title }}</a>{% endif %}
+  <nav class="media-item__nav prevnext" aria-label="Media">
+    {%- if page.previous -%}<a class="prevnext__prev" href="{{ page.previous.url }}">
+      <div class="prevnext__label"><span aria-hidden="true">&#171;</span><span class="post__text">Previous</span></div>
+      <div class="prevnext__title">{{ page.previous.title }}</div>
+    </a>{%- endif -%}
+    {%- if page.next -%}<a class="prevnext__next" href="{{ page.next.url }}">
+      <div class="prevnext__label"><span class="post__text">Next</span><span aria-hidden="true">&#187;</span></div>
+      <div class="prevnext__title">{{ page.next.title }}</div>
+    </a>{%- endif -%}
   </nav>
 </footer>

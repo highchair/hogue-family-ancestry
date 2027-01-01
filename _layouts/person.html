@@ -273,11 +273,16 @@ layout: default
 {% if page.revised-date %}
   <p><i><b>Last revised/updated</b> {{ page.revised-date | date: "%e %B %Y" }}</i></p>
 {% endif %}
-  <nav aria-label="Previous or Next Person">
-    <p>
-      {% if page.previous %}<a href="{{ page.previous.url }}"><span>Previous:</span> {{ page.previous.name }}</a>{% endif %}
-      {% if page.next %}<a href="{{ page.next.url }}"><span>Next:</span> {{ page.next.name }}</a>{% endif %}
-    </p>
+  <nav class="post__nav prevnext" aria-label="Previous or Next Person">
+    {%- if page.previous -%}<a class="prevnext__prev" href="{{ page.previous.url }}">
+      <div class="prevnext__label"><span aria-hidden="true">&#171;</span><span class="post__text">Previous</span></div>
+      <div class="prevnext__title">{{ page.previous.generation.display }} {{ page.previous.name }}</div>
+    </a>{%- endif -%}
+    {%- if page.next -%}<a class="prevnext__next" href="{{ page.next.url }}">
+      <div class="prevnext__label"><span class="post__text">Next</span><span aria-hidden="true">&#187;</span></div>
+      <div class="prevnext__title">{{ page.next.generation.display }} {{ page.next.name }}</div>
+    </a>{%- endif -%}
+
     <p><small><i>Previous and Next are ordered by birth year, not generation number.</i></small></p>
   </nav>
 </footer>

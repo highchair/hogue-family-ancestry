@@ -33,14 +33,14 @@ layout: default
       {% endif %}
     {% endfor %}
   {%- endif -%}
-  <nav class="post__nav" aria-label="Posts">
-    {%- if prev -%}<a class="post__nav__prev" href="{{ prev.url }}">
-      <div class="post__nav__label u__eyebrow"><span aria-hidden="true">&#171;</span><span class="post__nav__text">Previous</span></div>
-      <div class="post__nav__title">{{ prev.title }}</div>
+  <nav class="post__nav prevnext" aria-label="Posts">
+    {%- if prev -%}<a class="prevnext__prev" href="{{ prev.url }}">
+      <div class="prevnext__label"><span aria-hidden="true">&#171;</span><span class="post__text">Previous</span></div>
+      <div class="prevnext__title">{{ prev.title }}</div>
     </a>{%- endif -%}
-    {%- if next -%}<a class="post__nav__next" href="{{ next.url }}">
-      <div class="post__nav__label u__eyebrow"><span class="post__nav__text">Next</span><span aria-hidden="true">&#187;</span></div>
-      <div class="post__nav__title">{{ next.title }}</div>
+    {%- if next -%}<a class="prevnext__next" href="{{ next.url }}">
+      <div class="prevnext__label"><span class="post__text">Next</span><span aria-hidden="true">&#187;</span></div>
+      <div class="prevnext__title">{{ next.title }}</div>
     </a>{%- endif -%}
   </nav>
 </footer>

@@ -124,8 +124,8 @@
     nav {
       padding-block-start: var(--gs-b);
 
-      a span {
-        font-weight: var(--fw-sans-custom-light);
+      p {
+        flex: 0 1 100%;
       }
     }
   }

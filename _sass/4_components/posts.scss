@@ -1,0 +1,22 @@
+.l--post #content {
+
+  figure {
+
+    figcaption {
+      font-size: var(--fts-sm);
+      font-weight: var(--fw-sans-custom-bold);
+    }
+  }
+}
+
+.post {
+
+  &__header {}
+
+  &__title {}
+
+  /*footer*/ &__meta {
+    border-block-start: 0.5px solid var(--c-border);
+    padding-block: var(--gs-b) calc( var(--gs-b) * 2 );
+  }
+}
